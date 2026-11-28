@@ -91,7 +91,10 @@ jobs:
           - PDM_Firmware_TEK26
           - VCU_STM32_Firmware_V1
           - lart_bms
-          - T28_Firmware_Template
+        # Zephyr repos keep the files in lib/dbc instead of Core/DBC.
+        include:
+          - repository: T28_Firmware_Template
+            dbc_dir: lib/dbc
     steps:
       - name: Create consumer repository token
         id: app-token
@@ -118,22 +121,24 @@ jobs:
         id: source
         env:
           BUNDLE: ${{ runner.temp }}/t26-dbc-bundle
+          DBC_DIR: ${{ matrix.dbc_dir || 'Core/DBC' }}
         run: |
-          mkdir -p Core/DBC
+          mkdir -p "$DBC_DIR"
           for name in data_t26 autonomous_t26 powertrain_t26; do
-            cp "$BUNDLE/$name.c" "$BUNDLE/$name.h" Core/DBC/
+            cp "$BUNDLE/$name.c" "$BUNDLE/$name.h" "$DBC_DIR/"
           done
           echo "sha=$(cat "$BUNDLE/T26_DBC_COMMIT.txt")" >> "$GITHUB_OUTPUT"
 
       - name: Commit and push DBC files to the consumer default branch
         env:
           SOURCE_SHA: ${{ steps.source.outputs.sha }}
+          DBC_DIR: ${{ matrix.dbc_dir || 'Core/DBC' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- Core/DBC/data_t26.c Core/DBC/data_t26.h \
-            Core/DBC/autonomous_t26.c Core/DBC/autonomous_t26.h \
-            Core/DBC/powertrain_t26.c Core/DBC/powertrain_t26.h
+          git add -- "$DBC_DIR"/data_t26.c "$DBC_DIR"/data_t26.h \
+            "$DBC_DIR"/autonomous_t26.c "$DBC_DIR"/autonomous_t26.h \
+            "$DBC_DIR"/powertrain_t26.c "$DBC_DIR"/powertrain_t26.h
           if git diff --cached --quiet; then
             echo "DBC files are already up to date."
             exit 0
