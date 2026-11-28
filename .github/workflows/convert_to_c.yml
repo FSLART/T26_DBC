@@ -91,6 +91,7 @@ jobs:
           - PDM_Firmware_TEK26
           - VCU_STM32_Firmware_V1
           - lart_bms
+          - T28_Firmware_Template
     steps:
       - name: Create consumer repository token
         id: app-token
