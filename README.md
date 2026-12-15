@@ -1,115 +1,115 @@
 # T26_DBC_Aquisition_Boards
-# 📦 CAN DBC e Kvaser Database Editor
+# 📦 CAN DBC and Kvaser Database Editor
 
-## Índice
+## Table of Contents
 
-- [📘 O que é um ficheiro DBC?](#-o-que-é-um-ficheiro-dbc)
-- [✅ Vantagens de utilizar DBC](#-vantagens-de-utilizar-dbc)
-- [🛠️ Como usar o Kvaser Database Editor](#-como-usar-o-kvaser-database-editor)
-- [⚙️ Compilação Automática para Código C](#-compilação-automática-para-código-c)
-- [📟 Exemplo de uso no Teensy 4.1 (C/C++)](#-exemplo-de-uso-no-teensy-41-cc)
-
----
-
-## 📘 O que é um ficheiro DBC?
-
-Um ficheiro **DBC** (DataBase CAN) é um formato padronizado utilizado para descrever a estrutura das mensagens num barramento **CAN (Controller Area Network)**. Em vez de interpretar manualmente os bytes recebidos, o ficheiro DBC traduz essas mensagens em **sinais legíveis**, como velocidade, temperatura, estado de sensores, entre outros.
-
-### ✅ Vantagens de utilizar DBC:
-
-- **Facilidade de interpretação:** Converte mensagens cruas (em hexadecimal) em valores com nomes e unidades compreensíveis.
-- **Consistência:** Permite que múltiplos sistemas interpretem dados CAN da mesma forma.
-- **Automatização:** Softwares como o Kvaser Database Editor, Vector CANalyzer, e Python-CAN podem utilizar o DBC para decodificar mensagens automaticamente.
-- **Escalabilidade:** Simplifica o trabalho em redes CAN com muitas mensagens e sinais.
+- [📘 What is a DBC file?](#-what-is-a-dbc-file)
+- [✅ Advantages of using DBC](#-advantages-of-using-dbc)
+- [🛠️ How to use the Kvaser Database Editor](#-how-to-use-the-kvaser-database-editor)
+- [⚙️ Automatic Compilation to C Code](#-automatic-compilation-to-c-code)
+- [📟 Usage example on Teensy 4.1 (C/C++)](#-usage-example-on-teensy-41-cc)
 
 ---
 
-## 🛠️ Como usar o **Kvaser Database Editor**
+## 📘 What is a DBC file?
 
-O [**Kvaser Database Editor**]([https://kvaser.com/single-download/?download_id=47183])) é uma ferramenta gratuita da Kvaser para criar e editar ficheiros DBC.
+A **DBC** (DataBase CAN) file is a standardized format used to describe the structure of messages on a **CAN (Controller Area Network)** bus. Instead of manually interpreting the received bytes, the DBC file translates those messages into **readable signals**, such as speed, temperature, sensor states, among others.
 
-### 📥 Instalação
+### ✅ Advantages of using DBC:
 
-1. Visita o site oficial: https://kvaser.com/single-download/?download_id=47183
-2. Faz o download e instala o programa (Windows).
+- **Ease of interpretation:** Converts raw messages (in hexadecimal) into values with understandable names and units.
+- **Consistency:** Allows multiple systems to interpret CAN data in the same way.
+- **Automation:** Software such as Kvaser Database Editor, Vector CANalyzer and Python-CAN can use the DBC to decode messages automatically.
+- **Scalability:** Simplifies work on CAN networks with many messages and signals.
 
-Tuturial : https://resources.kvaser.com/PreProductionAssets/Product_Resources/UG_98033_kvaser_database_editor_userguide_2_0_0.pdf
+---
 
-### 📄 Criar um novo DBC
+## 🛠️ How to use the **Kvaser Database Editor**
 
-1. **Abrir o Kvaser Database Editor**.
-2. Selecionar `File > New` para criar uma nova base de dados.
-3. Introduzir um nome para o **nó transmissor (node)**, por exemplo, `ECU_Principal`.
+The [**Kvaser Database Editor**](https://kvaser.com/single-download/?download_id=47183) is a free tool from Kvaser for creating and editing DBC files.
 
-### ✍️ Adicionar Mensagens e Sinais
+### 📥 Installation
 
-1. **Criar uma nova mensagem:**
-   - Clicar com o botão direito em “Messages” > `Add message`.
-   - Definir:
-     - **Name:** Nome da mensagem (ex: `Velocidade_Viatura`)
-     - **ID:** Identificador CAN (ex: `0x101`)
-     - **DLC:** Comprimento em bytes (ex: `8`)
-     - **Transmitter:** Seleciona o nó correspondente
+1. Visit the official website: https://kvaser.com/single-download/?download_id=47183
+2. Download and install the program (Windows).
 
-2. **Adicionar sinais:**
-   - Dentro da mensagem, clicar com o botão direito > `Add signal`.
-   - Definir:
-     - **Name:** Nome do sinal (ex: `velocidade`)
-     - **Start bit:** Bit de início (ex: `0`)
-     - **Length:** Comprimento em bits (ex: `16`)
-     - **Byte order:** Intel (Little Endian) ou Motorola (Big Endian)
+Tutorial: https://resources.kvaser.com/PreProductionAssets/Product_Resources/UG_98033_kvaser_database_editor_userguide_2_0_0.pdf
+
+### 📄 Create a new DBC
+
+1. **Open the Kvaser Database Editor**.
+2. Select `File > New` to create a new database.
+3. Enter a name for the **transmitter node**, for example, `ECU_Principal`.
+
+### ✍️ Add Messages and Signals
+
+1. **Create a new message:**
+   - Right-click on “Messages” > `Add message`.
+   - Define:
+     - **Name:** Message name (e.g. `Velocidade_Viatura`)
+     - **ID:** CAN identifier (e.g. `0x101`)
+     - **DLC:** Length in bytes (e.g. `8`)
+     - **Transmitter:** Select the corresponding node
+
+2. **Add signals:**
+   - Inside the message, right-click > `Add signal`.
+   - Define:
+     - **Name:** Signal name (e.g. `velocidade`)
+     - **Start bit:** Start bit (e.g. `0`)
+     - **Length:** Length in bits (e.g. `16`)
+     - **Byte order:** Intel (Little Endian) or Motorola (Big Endian)
      - **Value type:** Signed/Unsigned
-     - **Factor e Offset:** Conversão para valor real (ex: factor = 0.1 → 100 = 10.0 km/h)
-     - **Unit:** Unidade (ex: `km/h`)
+     - **Factor and Offset:** Conversion to physical value (e.g. factor = 0.1 → 100 = 10.0 km/h)
+     - **Unit:** Unit (e.g. `km/h`)
 
-3. Guardar o ficheiro: `File > Save as` → escolhe um nome, por exemplo `can_database.dbc`.
+3. Save the file: `File > Save as` → choose a name, for example `can_database.dbc`.
 
 ---
 
-## ⚙️ Compilação Automática para Código C
+## ⚙️ Automatic Compilation to C Code
 
-Este repositório inclui um workflow do GitHub Actions que gera automaticamente código C a partir dos ficheiros DBC encontrados, usando o `cantools` com o comando `generate_c_source`.
+This repository includes a GitHub Actions workflow that automatically generates C code from the DBC files found, using `cantools` with the `generate_c_source` command.
 
-- Sempre que um ficheiro DBC for alterado e enviado para o repositório, o código C correspondente é regenerado automaticamente.
-- Os ficheiros gerados são colocados na pasta `generated/`.
-- Este código C pode ser usado diretamente em projetos de firmware, permitindo integrar as definições CAN de forma segura e eficiente.
+- Whenever a DBC file is changed and pushed to the repository, the corresponding C code is regenerated automatically.
+- The generated files are placed in the `generated/` folder.
+- This C code can be used directly in firmware projects, allowing the CAN definitions to be integrated safely and efficiently.
 
-Exemplo de comando para compilação:
+Example compilation command:
    python3 -m cantools generate_c_source Autonomous.dbc --output autonomous_c_output
 
-### 🔐 Verificação de Versão do DBC (SHA-256)
+### 🔐 DBC Version Check (SHA-256)
 
-O workflow que gere o código C também executa automaticamente o script `embed_dbc_sha256.py`, que calcula o hash **SHA-256** de cada ficheiro `.dbc` e insere o resultado como macro no respetivo cabeçalho gerado:
+The workflow that generates the C code also automatically runs the `embed_dbc_sha256.py` script, which computes the **SHA-256** hash of each `.dbc` file and inserts the result as a macro in the corresponding generated header:
 
 ```c
 #define DATA_T26_DBC_SHA256 0x3ee5339f1dc658c6ULL
 ```
 
-Para caber numa única **mensagem CAN clássica (máximo 8 bytes)**, o hash é truncado para os **primeiros 8 bytes (64 bits)** do SHA-256. A decisão de truncar para 64 bits é mais do que suficiente para detetar erros de versão:
+To fit in a single **classic CAN message (maximum 8 bytes)**, the hash is truncated to the **first 8 bytes (64 bits)** of the SHA-256. Truncating to 64 bits is more than enough to detect version mismatches:
 
-- Probabilidade de duas versões diferentes colidirem ≈ 2⁻⁶⁴;
-- Só haveria 50% de probabilidade de colisão ao fim de ~4.3 mil milhões de versões do DBC;
-- Os primeiros 64 bits de um hash criptográfico mantêm efeito avalanche completo — alterar 1 byte do DBC muda o valor.
+- Probability of two different versions colliding ≈ 2⁻⁶⁴;
+- There would only be a 50% chance of a collision after ~4.3 billion DBC versions;
+- The first 64 bits of a cryptographic hash keep the full avalanche effect — changing 1 byte of the DBC changes the value.
 
-Cada ECU pode enviar esta constante numa mensagem CAN (ex.: `memcpy(frame.buf, &DATA_T26_DBC_SHA256, 8)`) e os restantes ECUs comparam-na com a sua própria para verificar que todos utilizam a mesma versão do DBC.
+Each ECU can send this constant in a CAN message (e.g. `memcpy(frame.buf, &DATA_T26_DBC_SHA256, 8)`) and the other ECUs compare it with their own to verify that they all use the same DBC version.
 
-> ⚠️ **O envio/verificação desta constante é recomendada em todas as unidades.** Sem ela não existe forma de saber se um ECU corre uma versão desatualizada do DBC. Uma ECU com uma versão antiga interpreta as mensagens com bit orders, factors, offsets ou posições de sinais errados, o que pode resultar em leituras incorretas de sensores, atuação errada de sistemas (motor, travões, DC/DC) e falhas de segurança difíceis de diagnosticar — sintomas sem qualquer erro visível em runtime. Com a constante comparada, uma divergência de versão é detetada na primeira mensagem recebida e o sistema pode alertar/rejeitar o ECU em falta.
+> ⚠️ **Sending/checking this constant is recommended on every unit.** Without it there is no way to know whether an ECU is running an outdated version of the DBC. An ECU with an old version interprets messages with the wrong bit orders, factors, offsets or signal positions, which can result in incorrect sensor readings, wrong actuation of systems (motor, brakes, DC/DC) and safety failures that are hard to diagnose — symptoms without any visible error at runtime. With the constant compared, a version mismatch is detected on the first message received and the system can alert about/reject the offending ECU.
 
-#### 📤 Exemplo de envio (STM32 HAL, CAN 2.0)
+#### 📤 Sending example (STM32 HAL, CAN 2.0)
 
-Cada ECU envia periodicamente (ex.: a cada 1 s) a sua constante num frame de 8 bytes:
+Each ECU periodically (e.g. every 1 s) sends its constant in an 8-byte frame:
 
 ```c
 #include "stm32f4xx_hal.h"
-#include "data_t26/data_t26.h"   /* define DATA_T26_DBC_SHA256 */
+#include "data_t26/data_t26.h"   /* defines DATA_T26_DBC_SHA256 */
 
-#define DBC_VERSION_MSG_ID 0x055 /* ID dedicado apenas ao heartbeat de versão */
+#define DBC_VERSION_MSG_ID 0x055 /* ID dedicated to the version heartbeat only */
 
 CAN_TxHeaderTypeDef tx_header = {
     .StdId = DBC_VERSION_MSG_ID,
     .IDE = CAN_ID_STD,
     .RTR = CAN_RTR_DATA,
-    .DLC = 8,                    /* 64 bits -> uma frame CAN 2.0 completa */
+    .DLC = 8,                    /* 64 bits -> one full CAN 2.0 frame */
     .TransmitGlobalTime = DISABLE,
 };
 uint8_t tx_data[8];
@@ -120,39 +120,56 @@ memcpy(tx_data, &DATA_T26_DBC_SHA256, 8); /* little-endian / Intel */
 HAL_CAN_AddTxMessage(&hcan1, &tx_header, tx_data, &tx_mailbox);
 ```
 
-#### 📥 Exemplo de verificação (STM32 HAL, CAN 2.0)
+#### 📥 Checking example (STM32 HAL, CAN 2.0)
 
 ```c
 if (rx_header->IDE == CAN_ID_STD && rx_header->StdId == DBC_VERSION_MSG_ID) {
     uint64_t received;
     memcpy(&received, rx_data, 8);
     if (received != DATA_T26_DBC_SHA256) {
-        /* ECU com DBC desatualizado -> parar/alertar */
+        /* ECU with outdated DBC -> stop/alert */
     }
 }
 ```
 
-> ⚠️ Todos os ECUs devem usar o **mesmo byte order** (Intel/little-endian conforme acima) ao copiar a constante para a frame.
+> ⚠️ All ECUs must use the **same byte order** (Intel/little-endian as above) when copying the constant into the frame.
 
-> Nota: se a rede usar **CAN FD** (frames até 64 bytes), é possível enviar o SHA-256 **completo** (32 bytes) numa única mensagem.
+> Note: if the network uses **CAN FD** (frames up to 64 bytes), the **full** SHA-256 (32 bytes) can be sent in a single message.
 
 
-## Exportação para EXCEL
-o workflow do GitHub Actions exporta também para xls, com uma página por ficheiro dbc, e uma tabela por id como se pode ver na figura abaixo
+## 🔁 CAN bootloader messages
+
+The `Bootloader_*` messages are used to flash firmware over CAN and exist **identically** in `data_t26.dbc`, `autonomous_t26.dbc` and `powertrain_t26.dbc`. Updates are almost always done over the DATA CAN; the other DBCs only reserve the IDs.
+
+| ID | Message | Sender |
+|---|---|---|
+| `0x09` | `Bootloader_Bus_Control` (`Silence` 1 = go silent, 0 = resume; for all boards) | HOST |
+| `0x0A` | `Bootloader_Command` (`Board_ID` + `Command`: Enter_Flash_Mode, Ping, Begin, End, Abort, Boot) | HOST |
+| `0x0B` | `Bootloader_Firmware_Data` (`Board_ID`, `Offset`, 4 bytes) | HOST |
+| `0x0C` | `Bootloader_Response` (`Board_ID` + `Response`: Ready, Ack, Error, Version) | Programable_Board |
+
+IDs `0x0D`–`0x13` are reserved, and no other message may use `0x09`–`0x13`.
+
+`Board_ID` (value table `Bootloader_Board_IDs`): 0 None, 1–8 Acquisition_Board1–8, 9 VCU, 10 PDM, 11 BMS, 12 ICD, 13 Data_Station. For a new board, add the value to the table.
+
+**When changing a bootloader message, change it in all three DBCs.** CI runs `python check_bootloader_dbc.py` before generating the C code and fails if the three differ or if another message uses a reserved ID.
+
+## Excel Export
+The GitHub Actions workflow also exports to xls, with one sheet per DBC file and one table per ID, as shown in the figure below.
 ![image](https://github.com/user-attachments/assets/90f69d98-68a3-44f2-98c8-4df361548ea3)
 
 
 ---
 
-## 📟 Exemplo de uso no Teensy 4.1 (C/C++)
+## 📟 Usage example on Teensy 4.1 (C/C++)
 
-Aqui está um exemplo básico para Teensy 4.1 usando a biblioteca [FlexCAN_T4](https://github.com/collin80/FlexCAN_T4) para receber, decodificar e enviar mensagens CAN com o código C gerado a partir do DBC:
+Here is a basic example for Teensy 4.1 using the [FlexCAN_T4](https://github.com/collin80/FlexCAN_T4) library to receive, decode and send CAN messages with the C code generated from the DBC:
 
 ```c
 #include <Arduino.h>
-#include <FlexCAN_T4.h>  // Biblioteca CAN para Teensy 4.x
+#include <FlexCAN_T4.h>  // CAN library for Teensy 4.x
 
-// Inclui o ficheiro gerado automaticamente pelo cantools
+// Include the file automatically generated by cantools
 #include "generated/autonomous_dv_driving_dynamics_1.h"
 
 FlexCAN_T4<CAN1, RX_SIZE_256, TX_SIZE_16> CAN;
@@ -162,24 +179,24 @@ void setup() {
   CAN.begin();
   CAN.setBaudRate(500000);
 
-  // Ativa filtro para aceitar todas as mensagens (exemplo)
+  // Enable filter to accept all messages (example)
   CAN.setMBFilterAll();
 
-  Serial.println("CAN Teensy 4.1 exemplo iniciado");
+  Serial.println("CAN Teensy 4.1 example started");
 }
 
 void loop() {
   CAN_message_t rx_msg;
 
-  // Verifica se chegou alguma mensagem CAN
+  // Check whether a CAN message has arrived
   if (CAN.read(rx_msg)) {
-    Serial.print("Mensagem CAN recebida com ID: 0x");
+    Serial.print("CAN message received with ID: 0x");
     Serial.println(rx_msg.id, HEX);
 
-    // Suponhamos que esta mensagem corresponde ao tipo autonomous_dv_driving_dynamics_1
+    // Assume this message corresponds to the autonomous_dv_driving_dynamics_1 type
     struct autonomous_dv_driving_dynamics_1_t decoded_data;
 
-    // Decodifica os dados recebidos
+    // Decode the received data
     int ret = autonomous_dv_driving_dynamics_1_unpack(&decoded_data, rx_msg.buf, rx_msg.len);
     if (ret == 0) {
       Serial.print("Speed actual: ");
@@ -188,27 +205,27 @@ void loop() {
       Serial.println(decoded_data.speed_target);
       Serial.print("Steering angle actual: ");
       Serial.println(decoded_data.steering_angle_actual);
-      // Outros sinais podem ser lidos da mesma forma
+      // Other signals can be read the same way
     } else {
-      Serial.println("Erro ao decodificar mensagem");
+      Serial.println("Error decoding message");
     }
 
-    // Exemplo: prepara uma mensagem para enviar (alterando speed_target)
+    // Example: prepare a message to send (changing speed_target)
     struct autonomous_dv_driving_dynamics_1_t tx_data = decoded_data;
-    tx_data.speed_target = 150;  // Alterar valor para envio
+    tx_data.speed_target = 150;  // Change value for sending
 
     uint8_t tx_buf[8];
     autonomous_dv_driving_dynamics_1_pack(tx_buf, &tx_data, sizeof(tx_buf));
 
-    // Prepara mensagem CAN para envio
+    // Prepare CAN message for sending
     CAN_message_t tx_msg;
-    tx_msg.id = rx_msg.id;  // Usar mesmo ID ou outro conforme protocolo
+    tx_msg.id = rx_msg.id;  // Use the same ID or another according to the protocol
     tx_msg.len = 8;
     memcpy(tx_msg.buf, tx_buf, 8);
 
-    // Envia a mensagem CAN
+    // Send the CAN message
     CAN.write(tx_msg);
-    Serial.println("Mensagem CAN enviada com speed_target modificado.");
+    Serial.println("CAN message sent with modified speed_target.");
   }
 }
 

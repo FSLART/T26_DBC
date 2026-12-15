@@ -31,6 +31,9 @@ jobs:
           # Install latest version of cantools
           pip install --upgrade cantools openpyxl
 
+      - name: Check bootloader messages
+        run: python check_bootloader_dbc.py
+
       - name: Generate C code and commit
         run: |
           git config user.name "github-actions[bot]"
