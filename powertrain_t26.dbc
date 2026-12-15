@@ -1,4 +1,4 @@
-VERSION ""
+VERSION "HIPBNYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY/4/%%%/4/'%**4YYY///"
 
 
 NS_ : 
@@ -33,25 +33,17 @@ NS_ :
 
 BS_:
 
-BU_: AMS VCU HOST ISABELLE Acquisition_Board1 Acquisition_Board4 DTI_INV1 DTI_INV2 DTI_commands
+BU_: AMS VCU HOST ISABELLE Acquisition_Board1 Acquisition_Board4 DTI_INV1 DTI_INV2 DTI_commands Programable_Board
 
 
-VAL_TABLE_ _B9_Voltage_Channels 3 "3 Channels" 0 "0 Channels" ;
-VAL_TABLE_ _B9_Supply_Voltage 1 "12 / 24 V nominal supply voltage" ;
-VAL_TABLE_ _B9_Current 2500 "2500 A" 1000 "1000 A" 500 "500 A" 300 "300 A" 100 "100 A" ;
-VAL_TABLE_ _B9_Device_Type 2 "IVT-S" 1 "IVT-Mod" ;
-VAL_TABLE_ VtDevice_Com 2 "CAN 2 - not terminated" 1 "CAN 1 - terminated" 0 "none" ;
-VAL_TABLE_ VtDevice_TOI 3 "I" ;
-VAL_TABLE_ VtResetErrorLogdata 7 "Reset error current implausible" 6 "Reset error Vref" 5 "Reset error Underflow ADC ch2" 4 "Reset error Overflow ADC ch2" 3 "Reset error Underflow ADC ch1" 2 "Reset error Overflow ADC ch1" 1 "Reset error ADC interrupt" 0 "Reset all measurement errors" ;
-VAL_TABLE_ VtID_Result 0 "Vt_Result_inaktive" 8 "Vt_Result_Wh" 7 "Vt_Result_Ah" 6 "Vt_Result_W" 5 "Vt_Result_T" 4 "Vt_Result_U3" 3 "Vt_Result_U2" 2 "Vt_Result_U1" 1 "Vt_Result_I" ;
-VAL_TABLE_ VtID_Cmd 54 "Set_THRESHOLD_neg" 53 "Set_THRESHOLD_pos" 32 "Set_MODE_Result_I" 16 "Set_CAN_ID_Result_I" 52 "Set_MODE" 51 "START_OC_TEST" 50 "STORE" 49 "TRIGGER" 48 "Reset_Err_Log" 39 "Set_MODE_Result_Wh" 38 "Set_MODE_Result_Ah" 37 "Set_MODE_Result_W" 23 "Set_CAN_ID_Result_Wh" 22 "Set_CAN_ID_Result_Ah" 21 "Set_CAN_ID_Result_W" 20 "Set_CAN_ID_Result_T" 35 "Set_MODE_Result_U3" 31 "Set_CAN_ID_Cmd" 29 "Set_CAN_ID_Response" 19 "Set_CAN_ID_Result_U3" 18 "Set_CAN_ID_Result_U2" 36 "Set_MODE_Result_T" 34 "Set_MODE_Result_U2" 33 "Set_MODE_Result_U1" 17 "Set_CAN_ID_Result_U1" ;
-VAL_TABLE_ VtTriggerMode 2 "CYCLIC" 1 "TRIGGERED" 0 "DISABLED" ;
-VAL_TABLE_ VtRunMode 1 "START" 0 "STOP" ;
-VAL_TABLE_ VtID_Response 149 "ARTICLE_NUMBER" 148 "SERIAL NUMBER" 147 "SW_VERSION" 146 "DEVICE_ID" 145 "STATUS" 143 "CAN_ID" 142 "STORE_to_default" 134 "START_OC_TEST" 133 "Description for the value '0x85'" 132 "THRESHOLD" 131 "CONFIG" 130 "MODE" 129 "STORE" 128 "TRIGGER" ;
+VAL_TABLE_ Bootloader_Board_IDs 0 "None" 1 "Acquisition_Board1" 2 "Acquisition_Board2" 3 "Acquisition_Board3" 4 "Acquisition_Board4" 5 "Acquisition_Board5" 6 "Acquisition_Board6" 7 "Acquisition_Board7" 8 "Acquisition_Board8" 9 "VCU" 10 "PDM" 11 "BMS" 12 "ICD" 13 "Data_Station" ;
+VAL_TABLE_ Bootloader_Commands 0 "Enter_Flash_Mode" 1 "Ping" 2 "Begin" 3 "End" 4 "Abort" 5 "Boot" 6 "Firmware_Data" ;
+VAL_TABLE_ Bootloader_Responses 0 "Ready" 1 "Ack" 2 "Error" 3 "Version" ;
+VAL_TABLE_ Bootloader_Upload_States 0 "Idle" 1 "Erasing" 2 "Receiving" 3 "Validating" 4 "Committed" 5 "Failed" ;
+VAL_TABLE_ Bootloader_Reset_Motives 0 "Power_On" 1 "CAN_Request" 2 "No_Valid_Application" 3 "Watchdog" 4 "Rollback" 5 "Reset_Pin" 6 "Button" ;
+VAL_TABLE_ Bootloader_Error_IDs 0 "None" 1 "Header" 2 "TLV" 3 "Hash" 4 "Vectors" 5 "CRC" 6 "Frame" 7 "State" 8 "Size" 9 "Offset" 10 "Flash_Read" 11 "Flash_Write" 12 "Flash_Erase" 13 "Flash_Unlock" 14 "Flash_Lock" 15 "CAN_Queue" 16 "CAN_Timeout" 17 "Handoff" 18 "Flash_Config" 19 "Inactivity" 20 "Record" 21 "Flash_Operation" ;
 
-
-
-BO_ 3221225472 VECTOR__INDEPENDENT_SIG_MSG: 0 Vector__XXX
+BO_ 2147483648 VECTOR__INDEPENDENT_SIG_MSG: 0 Vector__XXX
  SG_ NewSignal_0003 : 24|8@1+ (1,0) [0|0] "" Vector__XXX
  SG_ NewSignal_0008 : 40|8@1+ (1,0) [0|0] "" Vector__XXX
  SG_ NewSignal_0001 : 48|8@1+ (1,0) [0|0] "" Vector__XXX
@@ -120,10 +112,10 @@ BO_ 3221225472 VECTOR__INDEPENDENT_SIG_MSG: 0 Vector__XXX
  SG_ Actual_ERPM : 7|32@0- (1,0) [-120000|120000] "ERPM"  AMS,VCU,HOST
  SG_ Actual_Duty : 39|16@0- (0.1,0) [-100|100] "%"  AMS,VCU,HOST
  SG_ Actual_InputVoltage : 55|16@0- (1,0) [0|1000] "V"  AMS,VCU,HOST
- SG_ module_voltage_sum : 0|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ module_voltage_avg : 16|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ module_voltage_min : 32|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ module_voltage_max : 48|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
+ SG_ module_voltage_sum : 0|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ module_voltage_avg : 16|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ module_voltage_min : 32|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ module_voltage_max : 48|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
 
 BO_ 131 Start_PreCharge: 1 VCU
  SG_ Precharge_Request : 0|1@0+ (1,0) [0|0] "ON/OFF" Vector__XXX
@@ -543,120 +535,120 @@ BO_ 1603 Slave_10_Temperature_ID_2: 8 AMS
  SG_ temperature_delta : 48|16@1+ (0.01,0) [0|0] "degC"  VCU,HOST
 
 BO_ 1605 Slave_10_MSC_ID_2: 8 AMS
- SG_ module_voltage_delta : 0|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ module_ic_voltage : 16|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ module_open_wire : 32|8@1+ (1,0) [0|18] ""  HOST,VCU
- SG_ module_ic_temperature : 40|16@1+ (1,0) [0|0] "degC"  HOST,VCU
+ SG_ module_voltage_delta : 0|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ module_ic_voltage : 16|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ module_open_wire : 32|8@1+ (1,0) [0|18] ""  VCU,HOST
+ SG_ module_ic_temperature : 40|16@1+ (1,0) [0|0] "degC"  VCU,HOST
 
 BO_ 1606 Slave_11_Voltage_ID_1: 8 AMS
- SG_ cell_voltage_1 : 0|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ cell_voltage_2 : 16|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ cell_voltage_3 : 32|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ cell_voltage_4 : 48|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
+ SG_ cell_voltage_1 : 0|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ cell_voltage_2 : 16|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ cell_voltage_3 : 32|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ cell_voltage_4 : 48|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
 
 BO_ 1607 Slave_11_Voltage_ID_2: 8 AMS
- SG_ cell_voltage_5 : 0|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ cell_voltage_6 : 16|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ cell_voltage_7 : 32|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ cell_voltage_8 : 48|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
+ SG_ cell_voltage_5 : 0|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ cell_voltage_6 : 16|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ cell_voltage_7 : 32|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ cell_voltage_8 : 48|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
 
 BO_ 1608 Slave_11_Voltage_ID_3: 8 AMS
- SG_ cell_voltage_9 : 0|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ cell_voltage_10 : 16|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ cell_voltage_11 : 32|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ cell_voltage_12 : 48|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
+ SG_ cell_voltage_9 : 0|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ cell_voltage_10 : 16|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ cell_voltage_11 : 32|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ cell_voltage_12 : 48|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
 
 BO_ 1609 Slave_11_Temperature_ID_1: 8 AMS
- SG_ temperature_value_1 : 0|16@1+ (0.01,0) [0|0] "degC"  HOST,VCU
- SG_ temperature_value_2 : 16|16@1+ (0.01,0) [0|0] "degC"  HOST,VCU
- SG_ temperature_value_3 : 32|16@1+ (0.01,0) [0|0] "degC"  HOST,VCU
- SG_ temperature_value_4 : 48|16@1+ (0.01,0) [0|0] "degC"  HOST,VCU
+ SG_ temperature_value_1 : 0|16@1+ (0.01,0) [0|0] "degC"  VCU,HOST
+ SG_ temperature_value_2 : 16|16@1+ (0.01,0) [0|0] "degC"  VCU,HOST
+ SG_ temperature_value_3 : 32|16@1+ (0.01,0) [0|0] "degC"  VCU,HOST
+ SG_ temperature_value_4 : 48|16@1+ (0.01,0) [0|0] "degC"  VCU,HOST
 
 BO_ 1610 Slave_11_Temperature_ID_2: 8 AMS
- SG_ temperature_value_5 : 0|16@1+ (0.01,0) [0|0] "degC"  HOST,VCU
- SG_ temperature_value_6 : 16|16@1+ (0.01,0) [0|0] "degC"  HOST,VCU
- SG_ temperature_maximum : 32|16@1+ (0.01,0) [0|0] "degC"  HOST,VCU
- SG_ temperature_delta : 48|16@1+ (0.01,0) [0|0] "degC"  HOST,VCU
+ SG_ temperature_value_5 : 0|16@1+ (0.01,0) [0|0] "degC"  VCU,HOST
+ SG_ temperature_value_6 : 16|16@1+ (0.01,0) [0|0] "degC"  VCU,HOST
+ SG_ temperature_maximum : 32|16@1+ (0.01,0) [0|0] "degC"  VCU,HOST
+ SG_ temperature_delta : 48|16@1+ (0.01,0) [0|0] "degC"  VCU,HOST
 
 BO_ 1611 Slave_11_MSC_ID_1: 8 AMS
- SG_ module_voltage_sum : 0|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ module_voltage_avg : 16|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ module_voltage_min : 32|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ module_voltage_max : 48|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
+ SG_ module_voltage_sum : 0|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ module_voltage_avg : 16|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ module_voltage_min : 32|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ module_voltage_max : 48|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
 
 BO_ 1612 Slave_11_MSC_ID_2: 8 AMS
- SG_ module_voltage_delta : 0|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ module_ic_voltage : 16|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ module_open_wire : 32|8@1+ (1,0) [0|18] ""  HOST,VCU
- SG_ module_ic_temperature : 40|16@1+ (1,0) [0|0] "degC"  HOST,VCU
+ SG_ module_voltage_delta : 0|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ module_ic_voltage : 16|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ module_open_wire : 32|8@1+ (1,0) [0|18] ""  VCU,HOST
+ SG_ module_ic_temperature : 40|16@1+ (1,0) [0|0] "degC"  VCU,HOST
 
 BO_ 1613 Slave_12_Voltage_ID_1: 8 AMS
- SG_ cell_voltage_1 : 0|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ cell_voltage_2 : 16|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ cell_voltage_3 : 32|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ cell_voltage_4 : 48|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
+ SG_ cell_voltage_1 : 0|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ cell_voltage_2 : 16|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ cell_voltage_3 : 32|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ cell_voltage_4 : 48|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
 
 BO_ 1614 Slave_12_Voltage_ID_2: 8 AMS
- SG_ cell_voltage_5 : 0|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ cell_voltage_6 : 16|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ cell_voltage_7 : 32|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ cell_voltage_8 : 48|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
+ SG_ cell_voltage_5 : 0|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ cell_voltage_6 : 16|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ cell_voltage_7 : 32|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ cell_voltage_8 : 48|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
 
 BO_ 1615 Slave_12_Voltage_ID_3: 8 AMS
- SG_ cell_voltage_9 : 0|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ cell_voltage_10 : 16|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ cell_voltage_11 : 32|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ cell_voltage_12 : 48|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
+ SG_ cell_voltage_9 : 0|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ cell_voltage_10 : 16|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ cell_voltage_11 : 32|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ cell_voltage_12 : 48|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
 
 BO_ 1616 Slave_12_Temperature_ID_1: 8 AMS
- SG_ temperature_value_1 : 0|16@1+ (0.01,0) [0|0] "degC"  HOST,VCU
- SG_ temperature_value_2 : 16|16@1+ (0.01,0) [0|0] "degC"  HOST,VCU
- SG_ temperature_value_3 : 32|16@1+ (0.01,0) [0|0] "degC"  HOST,VCU
- SG_ temperature_value_4 : 48|16@1+ (0.01,0) [0|0] "degC"  HOST,VCU
+ SG_ temperature_value_1 : 0|16@1+ (0.01,0) [0|0] "degC"  VCU,HOST
+ SG_ temperature_value_2 : 16|16@1+ (0.01,0) [0|0] "degC"  VCU,HOST
+ SG_ temperature_value_3 : 32|16@1+ (0.01,0) [0|0] "degC"  VCU,HOST
+ SG_ temperature_value_4 : 48|16@1+ (0.01,0) [0|0] "degC"  VCU,HOST
 
 BO_ 1617 Slave_12_Temperature_ID_2: 8 AMS
- SG_ temperature_value_5 : 0|16@1+ (0.01,0) [0|0] "degC"  HOST,VCU
- SG_ temperature_value_6 : 16|16@1+ (0.01,0) [0|0] "degC"  HOST,VCU
- SG_ temperature_maximum : 32|16@1+ (0.01,0) [0|0] "degC"  HOST,VCU
- SG_ temperature_delta : 48|16@1+ (0.01,0) [0|0] "degC"  HOST,VCU
+ SG_ temperature_value_5 : 0|16@1+ (0.01,0) [0|0] "degC"  VCU,HOST
+ SG_ temperature_value_6 : 16|16@1+ (0.01,0) [0|0] "degC"  VCU,HOST
+ SG_ temperature_maximum : 32|16@1+ (0.01,0) [0|0] "degC"  VCU,HOST
+ SG_ temperature_delta : 48|16@1+ (0.01,0) [0|0] "degC"  VCU,HOST
 
 BO_ 1618 Slave_12_MSC_ID_1: 8 AMS
- SG_ module_voltage_sum : 0|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ module_voltage_avg : 16|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ module_voltage_min : 32|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ module_voltage_max : 48|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
+ SG_ module_voltage_sum : 0|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ module_voltage_avg : 16|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ module_voltage_min : 32|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ module_voltage_max : 48|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
 
 BO_ 1619 Slave_12_MSC_ID_2: 8 AMS
- SG_ module_voltage_delta : 0|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ module_ic_voltage : 16|16@1+ (0.001,0) [0|0] "V"  HOST,VCU
- SG_ module_open_wire : 32|8@1+ (1,0) [0|18] ""  HOST,VCU
- SG_ module_ic_temperature : 40|16@1+ (1,0) [0|0] "degC"  HOST,VCU
+ SG_ module_voltage_delta : 0|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ module_ic_voltage : 16|16@1+ (0.001,0) [0|0] "V"  VCU,HOST
+ SG_ module_open_wire : 32|8@1+ (1,0) [0|18] ""  VCU,HOST
+ SG_ module_ic_temperature : 40|16@1+ (1,0) [0|0] "degC"  VCU,HOST
 
 BO_ 1793 Master_MSC_ID_1: 8 AMS
- SG_ mcu_vref : 0|8@1+ (0.01,2) [0|0] "V"  HOST,VCU
- SG_ mcu_temperature : 8|8@1+ (1,0) [0|0] "degC"  HOST,VCU
- SG_ ams_current_draw : 16|16@1+ (0.001,0) [0|65535] "A"  HOST,VCU
- SG_ master_firmware_version : 32|6@1+ (1,0) [0|0] ""  HOST,VCU
- SG_ master_fan_pwm : 40|8@1+ (0.392,0) [0|100] "PWM"  HOST,VCU
- SG_ master_state : 48|8@1+ (1,0) [0|0] ""  HOST,VCU
+ SG_ mcu_vref : 0|8@1+ (0.01,2) [0|0] "V"  VCU,HOST
+ SG_ mcu_temperature : 8|8@1+ (1,0) [0|0] "degC"  VCU,HOST
+ SG_ ams_current_draw : 16|16@1+ (0.001,0) [0|65535] "A"  VCU,HOST
+ SG_ master_firmware_version : 32|6@1+ (1,0) [0|0] ""  VCU,HOST
+ SG_ master_fan_pwm : 40|8@1+ (0.392,0) [0|100] "PWM"  VCU,HOST
+ SG_ master_state : 48|8@1+ (1,0) [0|0] ""  VCU,HOST
  SG_ adbms_pec_error : 39|1@1+ (1,0) [0|1] "" Vector__XXX
  SG_ fault_counter : 56|8@1+ (1,0) [0|0] "" Vector__XXX
 
 BO_ 1794 Master_PreCharge_ID_1: 8 AMS
- SG_ precharge_ctc_air_pos_state : 0|1@1+ (1,0) [0|0] "ON/OFF"  HOST,VCU
- SG_ precharge_ctc_air_min_state : 1|1@1+ (1,0) [0|0] "ON/OFF"  HOST,VCU
- SG_ precharge_ctc_charge_state : 2|1@1+ (1,0) [0|0] "ON/OFF"  HOST,VCU
- SG_ precharge_ctc_discharge_state : 3|1@1+ (1,0) [0|0] "ON/OFF"  HOST,VCU
- SG_ precharge_state : 8|8@1+ (1,0) [0|0] ""  HOST,VCU
+ SG_ precharge_ctc_air_pos_state : 0|1@1+ (1,0) [0|0] "ON/OFF"  VCU,HOST
+ SG_ precharge_ctc_air_min_state : 1|1@1+ (1,0) [0|0] "ON/OFF"  VCU,HOST
+ SG_ precharge_ctc_charge_state : 2|1@1+ (1,0) [0|0] "ON/OFF"  VCU,HOST
+ SG_ precharge_ctc_discharge_state : 3|1@1+ (1,0) [0|0] "ON/OFF"  VCU,HOST
+ SG_ precharge_state : 8|8@1+ (1,0) [0|0] ""  VCU,HOST
 
 BO_ 1320 IVT_Msg_Result_Wh: 6 ISABELLE
- SG_ IVT_Result_Wh_System_Error : 15|1@0+ (1,0) [0|0] ""  HOST,AMS,VCU
- SG_ IVT_Result_Wh_OCS : 12|1@0+ (1,0) [0|0] ""  HOST,AMS,VCU
- SG_ IVT_Result_Wh_Measurement_Error : 14|1@0+ (1,0) [0|0] ""  HOST,AMS,VCU
- SG_ IVT_Result_Wh_Channel_Error : 13|1@0+ (1,0) [0|0] ""  HOST,AMS,VCU
- SG_ IVT_Result_Wh : 23|32@0- (1,0) [-2147483648|2147483647] "Wh"  HOST,AMS,VCU
- SG_ IVT_MsgCount_Result_Wh : 11|4@0+ (1,0) [0|0] ""  HOST,AMS,VCU
- SG_ IVT_ID_Result_Wh : 7|8@0+ (1,0) [7|7] ""  HOST,AMS,VCU
+ SG_ IVT_Result_Wh_System_Error : 15|1@0+ (1,0) [0|0] ""  AMS,VCU,HOST
+ SG_ IVT_Result_Wh_OCS : 12|1@0+ (1,0) [0|0] ""  AMS,VCU,HOST
+ SG_ IVT_Result_Wh_Measurement_Error : 14|1@0+ (1,0) [0|0] ""  AMS,VCU,HOST
+ SG_ IVT_Result_Wh_Channel_Error : 13|1@0+ (1,0) [0|0] ""  AMS,VCU,HOST
+ SG_ IVT_Result_Wh : 23|32@0- (1,0) [-2147483648|2147483647] "Wh"  AMS,VCU,HOST
+ SG_ IVT_MsgCount_Result_Wh : 11|4@0+ (1,0) [0|0] ""  AMS,VCU,HOST
+ SG_ IVT_ID_Result_Wh : 7|8@0+ (1,0) [7|7] ""  AMS,VCU,HOST
 
 BO_ 1319 IVT_Msg_Result_As: 6 ISABELLE
  SG_ IVT_Result_As_System_Error : 15|1@0+ (1,0) [0|0] ""  AMS,VCU,HOST
@@ -672,9 +664,9 @@ BO_ 1318 IVT_Msg_Result_W: 6 ISABELLE
  SG_ IVT_Result_W_OCS : 12|1@0+ (1,0) [0|0] ""  AMS,VCU,HOST
  SG_ IVT_Result_W_Measurement_Error : 14|1@0+ (1,0) [0|0] ""  AMS,VCU,HOST
  SG_ IVT_Result_W_Channel_Error : 13|1@0+ (1,0) [0|0] ""  AMS,VCU,HOST
- SG_ IVT_Result_W : 23|32@0- (1,0) [-2147483648|2147483647] "W"  HOST,AMS,VCU
- SG_ IVT_MsgCount_Result_W : 11|4@0+ (1,0) [0|0] ""  HOST,AMS,VCU
- SG_ IVT_ID_Result_W : 7|8@0+ (1,0) [5|5] ""  HOST,AMS,VCU
+ SG_ IVT_Result_W : 23|32@0- (1,0) [-2147483648|2147483647] "W"  AMS,VCU,HOST
+ SG_ IVT_MsgCount_Result_W : 11|4@0+ (1,0) [0|0] ""  AMS,VCU,HOST
+ SG_ IVT_ID_Result_W : 7|8@0+ (1,0) [5|5] ""  AMS,VCU,HOST
 
 BO_ 1297 IVT_Msg_Response: 8 ISABELLE
  SG_ _B1_Trigger_spare m177 : 15|8@0+ (1,0) [0|0] ""  AMS,VCU,HOST
@@ -776,25 +768,25 @@ BO_ 1297 IVT_Msg_Response: 8 ISABELLE
  SG_ _BA_Resp_SW_Ver_Major_HW m186 : 15|8@0+ (1,0) [0|0] ""  AMS,VCU,HOST
  SG_ _BB_Resp_Serien_Nr m187 : 15|32@0+ (1,0) [0|0] ""  AMS,VCU,HOST
  SG_ _BC_Resp_Art_N m188 : 15|56@0+ (1,0) [0|0] ""  AMS,VCU,HOST
- SG_ IVT_ID_Response M : 7|8@0+ (1,0) [0|0] ""  HOST,AMS,VCU
+ SG_ IVT_ID_Response M : 7|8@0+ (1,0) [0|0] ""  AMS,VCU,HOST
 
 BO_ 1317 IVT_Msg_Result_T: 6 ISABELLE
  SG_ IVT_Result_T_System_Error : 15|1@0+ (1,0) [0|0] ""  AMS,VCU,HOST
  SG_ IVT_Result_T_OCS : 12|1@0+ (1,0) [0|0] ""  AMS,VCU,HOST
  SG_ IVT_Result_T_Measurement_Error : 14|1@0+ (1,0) [0|0] ""  AMS,VCU,HOST
  SG_ IVT_Result_T_Channel_Error : 13|1@0+ (1,0) [0|0] ""  AMS,VCU,HOST
- SG_ IVT_ID_Result_T : 7|8@0+ (1,0) [4|4] ""  HOST,AMS,VCU
- SG_ IVT_Result_T : 23|32@0- (0.1,0) [-2147483648|2147483647] "�C"  HOST,AMS,VCU
- SG_ IVT_MsgCount_Result_T : 11|4@0+ (1,0) [0|0] ""  HOST,AMS,VCU
+ SG_ IVT_ID_Result_T : 7|8@0+ (1,0) [4|4] ""  AMS,VCU,HOST
+ SG_ IVT_Result_T : 23|32@0- (0.1,0) [-2147483648|2147483647] "�C"  AMS,VCU,HOST
+ SG_ IVT_MsgCount_Result_T : 11|4@0+ (1,0) [0|0] ""  AMS,VCU,HOST
 
 BO_ 1316 IVT_Msg_Result_U3: 6 ISABELLE
  SG_ IVT_Result_U3_System_Error : 15|1@0+ (1,0) [0|0] ""  AMS,VCU,HOST
  SG_ IVT_Result_U3_OCS : 12|1@0+ (1,0) [0|0] ""  AMS,VCU,HOST
  SG_ IVT_Result_U3_Measurement_Error : 14|1@0+ (1,0) [0|0] ""  AMS,VCU,HOST
  SG_ IVT_Result_U3_Channel_Error : 13|1@0+ (1,0) [0|0] ""  AMS,VCU,HOST
- SG_ IVT_ID_Result_U3 : 7|8@0+ (1,0) [3|3] ""  HOST,AMS,VCU
- SG_ IVT_Result_U3 : 23|32@0- (1,0) [-2147483648|2147483647] "mV"  HOST,AMS,VCU
- SG_ IVT_MsgCount_Result_U3 : 11|4@0+ (1,0) [0|0] ""  HOST,AMS,VCU
+ SG_ IVT_ID_Result_U3 : 7|8@0+ (1,0) [3|3] ""  AMS,VCU,HOST
+ SG_ IVT_Result_U3 : 23|32@0- (1,0) [-2147483648|2147483647] "mV"  AMS,VCU,HOST
+ SG_ IVT_MsgCount_Result_U3 : 11|4@0+ (1,0) [0|0] ""  AMS,VCU,HOST
 
 BO_ 1315 IVT_Msg_Result_U2: 6 ISABELLE
  SG_ IVT_Result_U2_System_Error : 15|1@0+ (1,0) [0|0] ""  AMS,VCU,HOST
@@ -810,18 +802,18 @@ BO_ 1314 IVT_Msg_Result_U1: 6 ISABELLE
  SG_ IVT_Result_U1_Measurement_Error : 14|1@0+ (1,0) [0|0] ""  AMS,VCU,HOST
  SG_ IVT_Result_U1_Channel_Error : 13|1@0+ (1,0) [0|0] ""  AMS,VCU,HOST
  SG_ IVT_Result_U1_OCS : 12|1@0+ (1,0) [0|0] ""  AMS,VCU,HOST
- SG_ IVT_ID_Result_U1 : 7|8@0+ (1,0) [1|1] ""  HOST,AMS,VCU
- SG_ IVT_Result_U1 : 23|32@0- (1,0) [-2147483648|2147483647] "mV"  HOST,AMS,VCU
- SG_ IVT_MsgCount_Result_U1 : 11|4@0+ (1,0) [0|0] ""  HOST,AMS,VCU
+ SG_ IVT_ID_Result_U1 : 7|8@0+ (1,0) [1|1] ""  AMS,VCU,HOST
+ SG_ IVT_Result_U1 : 23|32@0- (1,0) [-2147483648|2147483647] "mV"  AMS,VCU,HOST
+ SG_ IVT_MsgCount_Result_U1 : 11|4@0+ (1,0) [0|0] ""  AMS,VCU,HOST
 
 BO_ 1313 IVT_Msg_Result_I: 6 ISABELLE
  SG_ IVT_Result_I_System_Error : 15|1@0+ (1,0) [0|0] ""  AMS,VCU,HOST
  SG_ IVT_Result_I_OCS : 12|1@0+ (1,0) [0|0] ""  AMS,VCU,HOST
  SG_ IVT_Result_I_Measurement_Error : 14|1@0+ (1,0) [0|0] ""  AMS,VCU,HOST
  SG_ IVT_Result_I_Channel_Error : 13|1@0+ (1,0) [0|0] ""  AMS,VCU,HOST
- SG_ IVT_ID_Result_I : 7|8@0+ (1,0) [0|0] ""  HOST,AMS,VCU
- SG_ IVT_MsgCount_Result_I : 11|4@0+ (1,0) [0|0] ""  HOST,AMS,VCU
- SG_ IVT_Result_I : 23|32@0- (1,0) [-2147483648|2147483647] "mA"  HOST,AMS,VCU
+ SG_ IVT_ID_Result_I : 7|8@0+ (1,0) [0|0] ""  AMS,VCU,HOST
+ SG_ IVT_MsgCount_Result_I : 11|4@0+ (1,0) [0|0] ""  AMS,VCU,HOST
+ SG_ IVT_Result_I : 23|32@0- (1,0) [-2147483648|2147483647] "mA"  AMS,VCU,HOST
 
 BO_ 1041 IVT_Msg_Cmd: 8 HOST
  SG_ _31_01_Trigger_U1 m49 : 17|1@0+ (1,0) [0|0] ""  ISABELLE
@@ -948,9 +940,6 @@ BO_ 1796 Master_MSC_ID_3: 8 AMS
 
 BO_ 130 Start_Balancing: 1 HOST
  SG_ Balancing_Request : 0|1@1+ (1,0) [0|1] "ON/OFF"  AMS
-
-BO_ 220 Start_Programmer: 1 HOST
- SG_ programming_request : 0|1@1+ (1,0) [0|1] "ON/OFF"  AMS
 
 BO_ 80 APPS_ADC_Raw: 4 Acquisition_Board1
  SG_ apps1_raw : 0|16@1+ (0.1,0) [0|0] "bits" Vector__XXX
@@ -1201,75 +1190,93 @@ BO_ 1604 Slave_10_MSC_ID_1: 8 AMS
  SG_ module_voltage_max : 48|16@1+ (0.001,0) [0|0] "V" Vector__XXX
 
 BO_ 1801 AMS_SDC_Feedback: 1 AMS
- SG_ SDC_State : 7|8@0+ (1,0) [0|1] ""  HOST,VCU
+ SG_ SDC_State : 7|8@0+ (1,0) [0|1] ""  VCU,HOST
 
 
+
+BO_ 9 Bootloader_Bus_Control: 1 HOST
+ SG_ Silence : 0|1@1+ (1,0) [0|1] ""  Programable_Board
+
+BO_ 10 Bootloader_Command: 8 HOST
+ SG_ Board_ID : 0|8@1+ (1,0) [0|255] ""  Programable_Board
+ SG_ Command M : 8|8@1+ (1,0) [0|255] ""  Programable_Board
+ SG_ Firmware_Size m2 : 16|32@1+ (1,0) [0|4294967295] "bytes"  Programable_Board
+ SG_ Firmware_CRC32 m3 : 16|32@1+ (1,0) [0|4294967295] ""  Programable_Board
+
+BO_ 11 Bootloader_Firmware_Data: 8 HOST
+ SG_ Board_ID : 0|8@1+ (1,0) [0|255] ""  Programable_Board
+ SG_ Offset : 8|24@1+ (1,0) [0|16777215] "bytes"  Programable_Board
+ SG_ Data : 32|32@1+ (1,0) [0|4294967295] ""  Programable_Board
+
+BO_ 12 Bootloader_Response: 8 Programable_Board
+ SG_ Board_ID : 0|8@1+ (1,0) [0|255] ""  HOST
+ SG_ Response M : 8|8@1+ (1,0) [0|255] ""  HOST
+ SG_ Protocol m0 : 16|8@1+ (1,0) [0|255] ""  HOST
+ SG_ Available_Slots m0 : 24|4@1+ (1,0) [0|15] ""  HOST
+ SG_ Upload_State m0 : 28|4@1+ (1,0) [0|15] ""  HOST
+ SG_ Reset_Motive m0 : 32|8@1+ (1,0) [0|255] ""  HOST
+ SG_ Major m0 : 40|8@1+ (1,0) [0|255] ""  HOST
+ SG_ Minor m0 : 48|8@1+ (1,0) [0|255] ""  HOST
+ SG_ Patch m0 : 56|8@1+ (1,0) [0|255] ""  HOST
+ SG_ Ack_Command m1 : 16|8@1+ (1,0) [0|255] ""  HOST
+ SG_ Next_Offset m1 : 24|24@1+ (1,0) [0|16777215] "bytes"  HOST
+ SG_ Error_Command m2 : 16|8@1+ (1,0) [0|255] ""  HOST
+ SG_ Error_ID m2 : 24|8@1+ (1,0) [0|255] ""  HOST
+ SG_ Operation_Cancelled m2 : 32|1@1+ (1,0) [0|1] ""  HOST
+ SG_ Detail m2 : 40|24@1+ (1,0) [0|16777215] ""  HOST
+ SG_ Hash m3 : 23|48@0+ (1,0) [0|281474976710655] ""  HOST
 
 CM_ BU_ HOST "The commnad sender
 ";
-CM_ BU_ ISABELLE "";
-CM_ BO_ 3221225472 "This is a message for not used signals, created by Vector CANdb++ DBC OLE DB Provider.";
-CM_ SG_ 3221225472 modules_detected "slave counter";
-CM_ SG_ 3221225472 CMD_MaxAcBrakeCurrent "Minimum AC current value depends on inverter configuration!";
-CM_ SG_ 3221225472 ControlMode "1: CONTROL_MODE_SPEED
+CM_ BO_ 2147483648 "This is a message for not used signals, created by Vector CANdb++ DBC OLE DB Provider.";
+CM_ SG_ 2147483648 modules_detected "slave counter";
+CM_ SG_ 2147483648 CMD_MaxAcBrakeCurrent "Minimum AC current value depends on inverter configuration!";
+CM_ SG_ 2147483648 ControlMode "1: CONTROL_MODE_SPEED
 2: CONTROL_MODE_CURRENT
 3: CONTROL_MODE_CURRENT_BRAKE
 4: CONTROL_MODE_POS
 7: CONTROL_MODE_NONE
 0, 5, 6: NOT USED
 ";
-CM_ SG_ 3221225472 TargetIq "The value represent how much Iq current the inverter is targeted to reach. This value excludes limits. For ex. if the target Iq is 50 A and temperature limit is hit, the values keep 50 A in any case, not including the deration of the temp. limit. This is useful in multi-inverter configuration to let know the secondary inverter the target Iq. ";
-CM_ SG_ 3221225472 MotorPosition "Motor position expressed in degrees.";
-CM_ SG_ 3221225472 isMotorStill "Represents if the motor in still position or not. 1: still, 0: rotating";
-CM_ SG_ 3221225472 CMD_SetDigOutput1 "0: OFF
+CM_ SG_ 2147483648 TargetIq "The value represent how much Iq current the inverter is targeted to reach. This value excludes limits. For ex. if the target Iq is 50 A and temperature limit is hit, the values keep 50 A in any case, not including the deration of the temp. limit. This is useful in multi-inverter configuration to let know the secondary inverter the target Iq. ";
+CM_ SG_ 2147483648 MotorPosition "Motor position expressed in degrees.";
+CM_ SG_ 2147483648 isMotorStill "Represents if the motor in still position or not. 1: still, 0: rotating";
+CM_ SG_ 2147483648 CMD_SetDigOutput1 "0: OFF
 1: ON";
-CM_ SG_ 3221225472 CMD_SetDigOutput2 "0: OFF
+CM_ SG_ 2147483648 CMD_SetDigOutput2 "0: OFF
 1: ON";
-CM_ SG_ 3221225472 CMD_SetDigOutput3 "0: OFF
+CM_ SG_ 2147483648 CMD_SetDigOutput3 "0: OFF
 1: ON";
-CM_ SG_ 3221225472 CMD_SetDigOutput4 "0: OFF
+CM_ SG_ 2147483648 CMD_SetDigOutput4 "0: OFF
 1: ON";
-CM_ SG_ 3221225472 CMD_MaxDcBrakeCurrent "Minimum DC current value depends on inverter configuration!";
-CM_ SG_ 3221225472 MaxAcCurrent "Max AC current configured with the DTI CAN tool.";
-CM_ SG_ 3221225472 AvailableMaxAcCurrent "Available max AC current. This value affected by the limitation functions (igbt temp, motortemp etc.) Defines how much current available from the configured one.";
-CM_ SG_ 3221225472 MinAcCurrent "Min AC current configured with the DTI CAN tool.";
-CM_ SG_ 3221225472 AvailableMinAcCurrent "Available min AC current. This value affected by the limitation functions (igbt temp, motortemp etc.) Defines how much current available from the configured one.";
-CM_ SG_ 3221225472 MaxDcCurrent "Max DC current configured with the DTI CAN tool.";
-CM_ SG_ 3221225472 AvailableMaxDcCurrent "Available max DC current. This value affected by the limitation functions (igbt temp, motortemp etc.) Defines how much current available from the configured one.";
-CM_ SG_ 3221225472 MinDcCurrent "Min DC current configured with the DTI CAN tool.";
-CM_ SG_ 3221225472 AvailableMinDcCurrent "Available min DC current. This value affected by the limitation functions (igbt temp, motortemp etc.) Defines how much current available from the configured one.";
-CM_ SG_ 3221225472 CMD_TargetBrakeCurrent "Max AC brake current depends on configuration!";
-CM_ SG_ 3221225472 CMD_TargetAcCurrent "Min/Max AC current depends on configuration!";
-CM_ SG_ 3221225472 Actual_Throttle "Throttle signal derived from analog inputs or CAN2.";
-CM_ SG_ 3221225472 Actual_Brake "Brake signal derived from analog inputs or CAN2.";
-CM_ SG_ 3221225472 CAN_map_version "Indicates the CAN map version. For ex: 23 -> 2,3 (V2,3)";
-CM_ SG_ 3221225472 Actual_FOC_id "FOC algorithm component Id.";
-CM_ SG_ 3221225472 Actual_FOC_iq "FOC algorithm component Iq";
-CM_ SG_ 3221225472 Actual_TempController "Temperature of the inverter semiconductors.";
-CM_ SG_ 3221225472 Actual_TempMotor "Temperature of the motor measured by the inverter.";
-CM_ SG_ 3221225472 Actual_FaultCode "Fault codes.";
-CM_ SG_ 3221225472 Actual_ACCurrent "The motor current. The sign of this value represents whether the motor is running(positive) current or regenerating (negative) current.";
-CM_ SG_ 3221225472 Actual_DCCurrent "DC Current: Current on DC side. The sign of this value represents whether the motor is running(positive) current or regenerating (negative) current.";
-CM_ SG_ 3221225472 Actual_ERPM "Electrical RPM
+CM_ SG_ 2147483648 CMD_MaxDcBrakeCurrent "Minimum DC current value depends on inverter configuration!";
+CM_ SG_ 2147483648 MaxAcCurrent "Max AC current configured with the DTI CAN tool.";
+CM_ SG_ 2147483648 AvailableMaxAcCurrent "Available max AC current. This value affected by the limitation functions (igbt temp, motortemp etc.) Defines how much current available from the configured one.";
+CM_ SG_ 2147483648 MinAcCurrent "Min AC current configured with the DTI CAN tool.";
+CM_ SG_ 2147483648 AvailableMinAcCurrent "Available min AC current. This value affected by the limitation functions (igbt temp, motortemp etc.) Defines how much current available from the configured one.";
+CM_ SG_ 2147483648 MaxDcCurrent "Max DC current configured with the DTI CAN tool.";
+CM_ SG_ 2147483648 AvailableMaxDcCurrent "Available max DC current. This value affected by the limitation functions (igbt temp, motortemp etc.) Defines how much current available from the configured one.";
+CM_ SG_ 2147483648 MinDcCurrent "Min DC current configured with the DTI CAN tool.";
+CM_ SG_ 2147483648 AvailableMinDcCurrent "Available min DC current. This value affected by the limitation functions (igbt temp, motortemp etc.) Defines how much current available from the configured one.";
+CM_ SG_ 2147483648 CMD_TargetBrakeCurrent "Max AC brake current depends on configuration!";
+CM_ SG_ 2147483648 CMD_TargetAcCurrent "Min/Max AC current depends on configuration!";
+CM_ SG_ 2147483648 Actual_Throttle "Throttle signal derived from analog inputs or CAN2.";
+CM_ SG_ 2147483648 Actual_Brake "Brake signal derived from analog inputs or CAN2.";
+CM_ SG_ 2147483648 CAN_map_version "Indicates the CAN map version. For ex: 23 -> 2,3 (V2,3)";
+CM_ SG_ 2147483648 Actual_FOC_id "FOC algorithm component Id.";
+CM_ SG_ 2147483648 Actual_FOC_iq "FOC algorithm component Iq";
+CM_ SG_ 2147483648 Actual_TempController "Temperature of the inverter semiconductors.";
+CM_ SG_ 2147483648 Actual_TempMotor "Temperature of the motor measured by the inverter.";
+CM_ SG_ 2147483648 Actual_FaultCode "Fault codes.";
+CM_ SG_ 2147483648 Actual_ACCurrent "The motor current. The sign of this value represents whether the motor is running(positive) current or regenerating (negative) current.";
+CM_ SG_ 2147483648 Actual_DCCurrent "DC Current: Current on DC side. The sign of this value represents whether the motor is running(positive) current or regenerating (negative) current.";
+CM_ SG_ 2147483648 Actual_ERPM "Electrical RPM
 Equation: ERPM = Motor RPM * number of the motor pole pairs.";
-CM_ SG_ 3221225472 Actual_Duty "The controller duty cycle. The sign of this value will represent whether the motor is running(positive) current or regenerating (negative) current.";
-CM_ SG_ 3221225472 Actual_InputVoltage "Input voltage is the DC voltage.";
-CM_ BO_ 1540 "";
+CM_ SG_ 2147483648 Actual_Duty "The controller duty cycle. The sign of this value will represent whether the motor is running(positive) current or regenerating (negative) current.";
+CM_ SG_ 2147483648 Actual_InputVoltage "Input voltage is the DC voltage.";
 CM_ BO_ 1541 "Node ID: 5 — Configure max AC current limit";
-CM_ SG_ 1542 module_open_wire "";
-CM_ SG_ 1549 module_open_wire "";
-CM_ SG_ 1556 module_open_wire "";
-CM_ SG_ 1563 module_open_wire "";
-CM_ SG_ 1570 module_open_wire "";
 CM_ BO_ 1573 "Node ID: 5 — Configure max AC brake current";
-CM_ SG_ 1577 module_open_wire "";
-CM_ SG_ 1584 module_open_wire "";
-CM_ SG_ 1591 module_open_wire "";
-CM_ SG_ 1598 module_open_wire "";
 CM_ BO_ 1605 "Node ID: 5 — Configure max DC current limit";
-CM_ SG_ 1605 module_open_wire "";
-CM_ SG_ 1612 module_open_wire "";
-CM_ SG_ 1619 module_open_wire "";
 CM_ SG_ 1793 master_state "Master State Machine
 ";
 CM_ SG_ 1793 adbms_pec_error "ADBMS PEC Error  (Error on comms)";
@@ -1448,8 +1455,327 @@ CM_ SG_ 229 INV2_CMD_SetDigOutput3 "Digital output 3: 0=OFF, 1=ON";
 CM_ SG_ 229 INV2_CMD_SetDigOutput4 "Digital output 4: 0=OFF, 1=ON";
 CM_ BO_ 357 "Node ID: 5 — Configure max DC brake current";
 CM_ SG_ 357 INV2_CMD_MaxDcBrakeCurrent "Max DC brake current. Min depends on inverter config";
+CM_ BO_ 9 "Broadcast. Silence=1: every board stops its normal transmissions until Silence=0 or reset";
+CM_ BO_ 10 "Host command to one board (Board_ID). The board answers with Bootloader_Response";
+CM_ BO_ 11 "4 bytes of the image at Offset, for the board in Board_ID. Answered with Response Ack (Next_Offset)";
+CM_ BO_ 12 "Board reply. Sent only when the host addresses that Board_ID";
+CM_ SG_ 10 Firmware_CRC32 "CRC-32 (IEEE, reflected) of the whole uploaded image";
+CM_ SG_ 12 Available_Slots "Bit mask of valid images: bit0 = application slot, bit1 = staging slot";
+CM_ SG_ 12 Hash "First 6 bytes of the git commit of the application (12 hex), from image TLV 0xA0";
+CM_ SG_ 12 Detail "Error-specific value: offset, byte count or HAL error";
+CM_ SG_ 12 Operation_Cancelled "1 = the upload was aborted and must restart with Begin";
 BA_DEF_  "BusType" STRING ;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","reserved","J1939PG","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","StandardCAN_FD","ExtendedCAN_FD";
+BA_DEF_ BO_  "CANFD_BRS" ENUM  "0","1";
 BA_DEF_DEF_  "BusType" "CAN";
+BA_DEF_DEF_  "VFrameFormat" "StandardCAN";
+BA_DEF_DEF_  "CANFD_BRS" "0";
+BA_ "VFrameFormat" BO_ 2147483648 1;
+BA_ "CANFD_BRS" BO_ 2147483648 0;
+BA_ "VFrameFormat" BO_ 131 0;
+BA_ "CANFD_BRS" BO_ 131 0;
+BA_ "VFrameFormat" BO_ 1536 0;
+BA_ "CANFD_BRS" BO_ 1536 0;
+BA_ "VFrameFormat" BO_ 1537 0;
+BA_ "CANFD_BRS" BO_ 1537 0;
+BA_ "VFrameFormat" BO_ 1538 0;
+BA_ "CANFD_BRS" BO_ 1538 0;
+BA_ "VFrameFormat" BO_ 1539 0;
+BA_ "CANFD_BRS" BO_ 1539 0;
+BA_ "VFrameFormat" BO_ 1540 0;
+BA_ "CANFD_BRS" BO_ 1540 0;
+BA_ "VFrameFormat" BO_ 1541 0;
+BA_ "CANFD_BRS" BO_ 1541 0;
+BA_ "VFrameFormat" BO_ 1542 0;
+BA_ "CANFD_BRS" BO_ 1542 0;
+BA_ "VFrameFormat" BO_ 1543 0;
+BA_ "CANFD_BRS" BO_ 1543 0;
+BA_ "VFrameFormat" BO_ 1544 0;
+BA_ "CANFD_BRS" BO_ 1544 0;
+BA_ "VFrameFormat" BO_ 1545 0;
+BA_ "CANFD_BRS" BO_ 1545 0;
+BA_ "VFrameFormat" BO_ 1546 0;
+BA_ "CANFD_BRS" BO_ 1546 0;
+BA_ "VFrameFormat" BO_ 1547 0;
+BA_ "CANFD_BRS" BO_ 1547 0;
+BA_ "VFrameFormat" BO_ 1548 0;
+BA_ "CANFD_BRS" BO_ 1548 0;
+BA_ "VFrameFormat" BO_ 1549 0;
+BA_ "CANFD_BRS" BO_ 1549 0;
+BA_ "VFrameFormat" BO_ 1550 0;
+BA_ "CANFD_BRS" BO_ 1550 0;
+BA_ "VFrameFormat" BO_ 1551 0;
+BA_ "CANFD_BRS" BO_ 1551 0;
+BA_ "VFrameFormat" BO_ 1552 0;
+BA_ "CANFD_BRS" BO_ 1552 0;
+BA_ "VFrameFormat" BO_ 1553 0;
+BA_ "CANFD_BRS" BO_ 1553 0;
+BA_ "VFrameFormat" BO_ 1554 0;
+BA_ "CANFD_BRS" BO_ 1554 0;
+BA_ "VFrameFormat" BO_ 1555 0;
+BA_ "CANFD_BRS" BO_ 1555 0;
+BA_ "VFrameFormat" BO_ 1556 0;
+BA_ "CANFD_BRS" BO_ 1556 0;
+BA_ "VFrameFormat" BO_ 1557 0;
+BA_ "CANFD_BRS" BO_ 1557 0;
+BA_ "VFrameFormat" BO_ 1558 0;
+BA_ "CANFD_BRS" BO_ 1558 0;
+BA_ "VFrameFormat" BO_ 1559 0;
+BA_ "CANFD_BRS" BO_ 1559 0;
+BA_ "VFrameFormat" BO_ 1560 0;
+BA_ "CANFD_BRS" BO_ 1560 0;
+BA_ "VFrameFormat" BO_ 1561 0;
+BA_ "CANFD_BRS" BO_ 1561 0;
+BA_ "VFrameFormat" BO_ 1562 0;
+BA_ "CANFD_BRS" BO_ 1562 0;
+BA_ "VFrameFormat" BO_ 1563 0;
+BA_ "CANFD_BRS" BO_ 1563 0;
+BA_ "VFrameFormat" BO_ 1564 0;
+BA_ "CANFD_BRS" BO_ 1564 0;
+BA_ "VFrameFormat" BO_ 1565 0;
+BA_ "CANFD_BRS" BO_ 1565 0;
+BA_ "VFrameFormat" BO_ 1566 0;
+BA_ "CANFD_BRS" BO_ 1566 0;
+BA_ "VFrameFormat" BO_ 1567 0;
+BA_ "CANFD_BRS" BO_ 1567 0;
+BA_ "VFrameFormat" BO_ 1568 0;
+BA_ "CANFD_BRS" BO_ 1568 0;
+BA_ "VFrameFormat" BO_ 1569 0;
+BA_ "CANFD_BRS" BO_ 1569 0;
+BA_ "VFrameFormat" BO_ 1570 0;
+BA_ "CANFD_BRS" BO_ 1570 0;
+BA_ "VFrameFormat" BO_ 1571 0;
+BA_ "CANFD_BRS" BO_ 1571 0;
+BA_ "VFrameFormat" BO_ 1572 0;
+BA_ "CANFD_BRS" BO_ 1572 0;
+BA_ "VFrameFormat" BO_ 1573 0;
+BA_ "CANFD_BRS" BO_ 1573 0;
+BA_ "VFrameFormat" BO_ 1574 0;
+BA_ "CANFD_BRS" BO_ 1574 0;
+BA_ "VFrameFormat" BO_ 1575 0;
+BA_ "CANFD_BRS" BO_ 1575 0;
+BA_ "VFrameFormat" BO_ 1576 0;
+BA_ "CANFD_BRS" BO_ 1576 0;
+BA_ "VFrameFormat" BO_ 1577 0;
+BA_ "CANFD_BRS" BO_ 1577 0;
+BA_ "VFrameFormat" BO_ 1578 0;
+BA_ "CANFD_BRS" BO_ 1578 0;
+BA_ "VFrameFormat" BO_ 1579 0;
+BA_ "CANFD_BRS" BO_ 1579 0;
+BA_ "VFrameFormat" BO_ 1580 0;
+BA_ "CANFD_BRS" BO_ 1580 0;
+BA_ "VFrameFormat" BO_ 1581 0;
+BA_ "CANFD_BRS" BO_ 1581 0;
+BA_ "VFrameFormat" BO_ 1582 0;
+BA_ "CANFD_BRS" BO_ 1582 0;
+BA_ "VFrameFormat" BO_ 1583 0;
+BA_ "CANFD_BRS" BO_ 1583 0;
+BA_ "VFrameFormat" BO_ 1584 0;
+BA_ "CANFD_BRS" BO_ 1584 0;
+BA_ "VFrameFormat" BO_ 1585 0;
+BA_ "CANFD_BRS" BO_ 1585 0;
+BA_ "VFrameFormat" BO_ 1586 0;
+BA_ "CANFD_BRS" BO_ 1586 0;
+BA_ "VFrameFormat" BO_ 1587 0;
+BA_ "CANFD_BRS" BO_ 1587 0;
+BA_ "VFrameFormat" BO_ 1588 0;
+BA_ "CANFD_BRS" BO_ 1588 0;
+BA_ "VFrameFormat" BO_ 1589 0;
+BA_ "CANFD_BRS" BO_ 1589 0;
+BA_ "VFrameFormat" BO_ 1590 0;
+BA_ "CANFD_BRS" BO_ 1590 0;
+BA_ "VFrameFormat" BO_ 1591 0;
+BA_ "CANFD_BRS" BO_ 1591 0;
+BA_ "VFrameFormat" BO_ 1592 0;
+BA_ "CANFD_BRS" BO_ 1592 0;
+BA_ "VFrameFormat" BO_ 1593 0;
+BA_ "CANFD_BRS" BO_ 1593 0;
+BA_ "VFrameFormat" BO_ 1594 0;
+BA_ "CANFD_BRS" BO_ 1594 0;
+BA_ "VFrameFormat" BO_ 1595 0;
+BA_ "CANFD_BRS" BO_ 1595 0;
+BA_ "VFrameFormat" BO_ 1596 0;
+BA_ "CANFD_BRS" BO_ 1596 0;
+BA_ "VFrameFormat" BO_ 1597 0;
+BA_ "CANFD_BRS" BO_ 1597 0;
+BA_ "VFrameFormat" BO_ 1598 0;
+BA_ "CANFD_BRS" BO_ 1598 0;
+BA_ "VFrameFormat" BO_ 1599 0;
+BA_ "CANFD_BRS" BO_ 1599 0;
+BA_ "VFrameFormat" BO_ 1600 0;
+BA_ "CANFD_BRS" BO_ 1600 0;
+BA_ "VFrameFormat" BO_ 1601 0;
+BA_ "CANFD_BRS" BO_ 1601 0;
+BA_ "VFrameFormat" BO_ 1602 0;
+BA_ "CANFD_BRS" BO_ 1602 0;
+BA_ "VFrameFormat" BO_ 1603 0;
+BA_ "CANFD_BRS" BO_ 1603 0;
+BA_ "VFrameFormat" BO_ 1605 0;
+BA_ "CANFD_BRS" BO_ 1605 0;
+BA_ "VFrameFormat" BO_ 1606 0;
+BA_ "CANFD_BRS" BO_ 1606 0;
+BA_ "VFrameFormat" BO_ 1607 0;
+BA_ "CANFD_BRS" BO_ 1607 0;
+BA_ "VFrameFormat" BO_ 1608 0;
+BA_ "CANFD_BRS" BO_ 1608 0;
+BA_ "VFrameFormat" BO_ 1609 0;
+BA_ "CANFD_BRS" BO_ 1609 0;
+BA_ "VFrameFormat" BO_ 1610 0;
+BA_ "CANFD_BRS" BO_ 1610 0;
+BA_ "VFrameFormat" BO_ 1611 0;
+BA_ "CANFD_BRS" BO_ 1611 0;
+BA_ "VFrameFormat" BO_ 1612 0;
+BA_ "CANFD_BRS" BO_ 1612 0;
+BA_ "VFrameFormat" BO_ 1613 0;
+BA_ "CANFD_BRS" BO_ 1613 0;
+BA_ "VFrameFormat" BO_ 1614 0;
+BA_ "CANFD_BRS" BO_ 1614 0;
+BA_ "VFrameFormat" BO_ 1615 0;
+BA_ "CANFD_BRS" BO_ 1615 0;
+BA_ "VFrameFormat" BO_ 1616 0;
+BA_ "CANFD_BRS" BO_ 1616 0;
+BA_ "VFrameFormat" BO_ 1617 0;
+BA_ "CANFD_BRS" BO_ 1617 0;
+BA_ "VFrameFormat" BO_ 1618 0;
+BA_ "CANFD_BRS" BO_ 1618 0;
+BA_ "VFrameFormat" BO_ 1619 0;
+BA_ "CANFD_BRS" BO_ 1619 0;
+BA_ "VFrameFormat" BO_ 1793 0;
+BA_ "CANFD_BRS" BO_ 1793 0;
+BA_ "VFrameFormat" BO_ 1794 0;
+BA_ "CANFD_BRS" BO_ 1794 0;
+BA_ "VFrameFormat" BO_ 1320 0;
+BA_ "CANFD_BRS" BO_ 1320 0;
+BA_ "VFrameFormat" BO_ 1319 0;
+BA_ "CANFD_BRS" BO_ 1319 0;
+BA_ "VFrameFormat" BO_ 1318 0;
+BA_ "CANFD_BRS" BO_ 1318 0;
+BA_ "VFrameFormat" BO_ 1297 0;
+BA_ "CANFD_BRS" BO_ 1297 0;
+BA_ "VFrameFormat" BO_ 1317 0;
+BA_ "CANFD_BRS" BO_ 1317 0;
+BA_ "VFrameFormat" BO_ 1316 0;
+BA_ "CANFD_BRS" BO_ 1316 0;
+BA_ "VFrameFormat" BO_ 1315 0;
+BA_ "CANFD_BRS" BO_ 1315 0;
+BA_ "VFrameFormat" BO_ 1314 0;
+BA_ "CANFD_BRS" BO_ 1314 0;
+BA_ "VFrameFormat" BO_ 1313 0;
+BA_ "CANFD_BRS" BO_ 1313 0;
+BA_ "VFrameFormat" BO_ 1041 0;
+BA_ "CANFD_BRS" BO_ 1041 0;
+BA_ "VFrameFormat" BO_ 1795 0;
+BA_ "CANFD_BRS" BO_ 1795 0;
+BA_ "VFrameFormat" BO_ 1796 0;
+BA_ "CANFD_BRS" BO_ 1796 0;
+BA_ "VFrameFormat" BO_ 130 0;
+BA_ "CANFD_BRS" BO_ 130 0;
+BA_ "VFrameFormat" BO_ 80 0;
+BA_ "CANFD_BRS" BO_ 80 0;
+BA_ "VFrameFormat" BO_ 96 0;
+BA_ "CANFD_BRS" BO_ 96 0;
+BA_ "VFrameFormat" BO_ 112 0;
+BA_ "CANFD_BRS" BO_ 112 0;
+BA_ "VFrameFormat" BO_ 1797 0;
+BA_ "CANFD_BRS" BO_ 1797 0;
+BA_ "VFrameFormat" BO_ 1798 0;
+BA_ "CANFD_BRS" BO_ 1798 0;
+BA_ "VFrameFormat" BO_ 129 0;
+BA_ "CANFD_BRS" BO_ 129 0;
+BA_ "VFrameFormat" BO_ 1872 0;
+BA_ "CANFD_BRS" BO_ 1872 0;
+BA_ "VFrameFormat" BO_ 1028 0;
+BA_ "CANFD_BRS" BO_ 1028 0;
+BA_ "VFrameFormat" BO_ 1060 0;
+BA_ "CANFD_BRS" BO_ 1060 0;
+BA_ "VFrameFormat" BO_ 1092 0;
+BA_ "CANFD_BRS" BO_ 1092 0;
+BA_ "VFrameFormat" BO_ 1124 0;
+BA_ "CANFD_BRS" BO_ 1124 0;
+BA_ "VFrameFormat" BO_ 1156 0;
+BA_ "CANFD_BRS" BO_ 1156 0;
+BA_ "VFrameFormat" BO_ 996 0;
+BA_ "CANFD_BRS" BO_ 996 0;
+BA_ "VFrameFormat" BO_ 1188 0;
+BA_ "CANFD_BRS" BO_ 1188 0;
+BA_ "VFrameFormat" BO_ 1220 0;
+BA_ "CANFD_BRS" BO_ 1220 0;
+BA_ "VFrameFormat" BO_ 388 0;
+BA_ "CANFD_BRS" BO_ 388 0;
+BA_ "VFrameFormat" BO_ 36 0;
+BA_ "CANFD_BRS" BO_ 36 0;
+BA_ "VFrameFormat" BO_ 68 0;
+BA_ "CANFD_BRS" BO_ 68 0;
+BA_ "VFrameFormat" BO_ 100 0;
+BA_ "CANFD_BRS" BO_ 100 0;
+BA_ "VFrameFormat" BO_ 132 0;
+BA_ "CANFD_BRS" BO_ 132 0;
+BA_ "VFrameFormat" BO_ 164 0;
+BA_ "CANFD_BRS" BO_ 164 0;
+BA_ "VFrameFormat" BO_ 196 0;
+BA_ "CANFD_BRS" BO_ 196 0;
+BA_ "VFrameFormat" BO_ 228 0;
+BA_ "CANFD_BRS" BO_ 228 0;
+BA_ "VFrameFormat" BO_ 260 0;
+BA_ "CANFD_BRS" BO_ 260 0;
+BA_ "VFrameFormat" BO_ 292 0;
+BA_ "CANFD_BRS" BO_ 292 0;
+BA_ "VFrameFormat" BO_ 324 0;
+BA_ "CANFD_BRS" BO_ 324 0;
+BA_ "VFrameFormat" BO_ 356 0;
+BA_ "CANFD_BRS" BO_ 356 0;
+BA_ "VFrameFormat" BO_ 1029 0;
+BA_ "CANFD_BRS" BO_ 1029 0;
+BA_ "VFrameFormat" BO_ 1061 0;
+BA_ "CANFD_BRS" BO_ 1061 0;
+BA_ "VFrameFormat" BO_ 1093 0;
+BA_ "CANFD_BRS" BO_ 1093 0;
+BA_ "VFrameFormat" BO_ 1125 0;
+BA_ "CANFD_BRS" BO_ 1125 0;
+BA_ "VFrameFormat" BO_ 1157 0;
+BA_ "CANFD_BRS" BO_ 1157 0;
+BA_ "VFrameFormat" BO_ 997 0;
+BA_ "CANFD_BRS" BO_ 997 0;
+BA_ "VFrameFormat" BO_ 1189 0;
+BA_ "CANFD_BRS" BO_ 1189 0;
+BA_ "VFrameFormat" BO_ 1221 0;
+BA_ "CANFD_BRS" BO_ 1221 0;
+BA_ "VFrameFormat" BO_ 389 0;
+BA_ "CANFD_BRS" BO_ 389 0;
+BA_ "VFrameFormat" BO_ 37 0;
+BA_ "CANFD_BRS" BO_ 37 0;
+BA_ "VFrameFormat" BO_ 69 0;
+BA_ "CANFD_BRS" BO_ 69 0;
+BA_ "VFrameFormat" BO_ 101 0;
+BA_ "CANFD_BRS" BO_ 101 0;
+BA_ "VFrameFormat" BO_ 133 0;
+BA_ "CANFD_BRS" BO_ 133 0;
+BA_ "VFrameFormat" BO_ 165 0;
+BA_ "CANFD_BRS" BO_ 165 0;
+BA_ "VFrameFormat" BO_ 197 0;
+BA_ "CANFD_BRS" BO_ 197 0;
+BA_ "VFrameFormat" BO_ 229 0;
+BA_ "CANFD_BRS" BO_ 229 0;
+BA_ "VFrameFormat" BO_ 261 0;
+BA_ "CANFD_BRS" BO_ 261 0;
+BA_ "VFrameFormat" BO_ 293 0;
+BA_ "CANFD_BRS" BO_ 293 0;
+BA_ "VFrameFormat" BO_ 325 0;
+BA_ "CANFD_BRS" BO_ 325 0;
+BA_ "VFrameFormat" BO_ 357 0;
+BA_ "CANFD_BRS" BO_ 357 0;
+BA_ "VFrameFormat" BO_ 1604 0;
+BA_ "CANFD_BRS" BO_ 1604 0;
+BA_ "VFrameFormat" BO_ 1801 0;
+BA_ "CANFD_BRS" BO_ 1801 0;
+BA_ "VFrameFormat" BO_ 9 0;
+BA_ "CANFD_BRS" BO_ 9 0;
+BA_ "VFrameFormat" BO_ 10 0;
+BA_ "CANFD_BRS" BO_ 10 0;
+BA_ "VFrameFormat" BO_ 11 0;
+BA_ "CANFD_BRS" BO_ 11 0;
+BA_ "VFrameFormat" BO_ 12 0;
+BA_ "CANFD_BRS" BO_ 12 0;
 VAL_ 131 Precharge_Request 0 "open/de-energize" 1 "close/energize contactors" ;
 VAL_ 1542 module_open_wire 0 "No open wire" 1 "Cell 1" 2 "Cell 2" 3 "Cell 3" 4 "Cell 4" 5 "Cell 5" 6 "Cell 6" 7 "Cell 7" 8 "Cell 8" 9 "Cell 9" 10 "Cell 10" 11 "Cell 11" 12 "Cell 12" 13 "GPIO 1" 14 "GPIO 2" 15 "GPIO 3" 16 "GPIO 4" 17 "GPIO 5" 18 "GPIO 6" ;
 VAL_ 1542 module_overvoltage 0 "No Fault" 1 "Overvoltage Detected" ;
@@ -1477,7 +1803,6 @@ VAL_ 1795 fault1_index_type 0 "SLAVE" 1 "CELL" 2 "CHANNEL" 3 "CONTACTORS" 4 "SLA
 VAL_ 1795 fault2_code 0 "FAULT_OVERVOLTAGE" 1 "FAULT_UNDERVOLTAGE" 2 "FAULT_OVERTEMPERATURE" 3 "FAULT_UNDERTEMPERATURE" 4 "FAULT_OVERTEMPERATURE_DISCHARGE" 5 "FAULT_UNDERTEMPERATURE_CHARGE" 6 "FAULT_TEMP_SENSOR_OPEN" 7 "FAULT_SLAVE_NOT_DETECTED" 8 "FAULT_PEC_ERROR" 9 "FAULT_OPEN_WIRE" 10 "FAULT_ACQUISITION_TIMEOUT" 11 "FAULT_CAN_SEND_ERROR" 12 "FAULT_CAN_INIT_ERROR" 13 "FAULT_CAN_MAILBOX_FULL" 14 "FAULT_CAN_BUS_OFF" 15 "FAULT_CAN_RECEIVE_ERROR" 16 "FAULT_INVERTER_TIMEOUT" 17 "FAULT_VCU_TIMEOUT" 18 "FAULT_PDM_TIMEOUT" 19 "FAULT_CHARGER_TIMEOUT" 20 "FAULT_ACQUISITION_NODE_TIMEOUT" 21 "FAULT_CONTACTOR_MISMATCH" 22 "FAULT_PRECHARGE_TIMEOUT" 23 "FAULT_PRECHARGE_FAILURE" 24 "FAULT_SDC_TRIGGERED" 25 "FAULT_BALANCING_ERROR" 26 "FAULT_BALANCING_OVERTEMP" 27 "FAULT_ADC_ERROR" 28 "FAULT_CURRENT_SENSOR_ERROR" 29 "FAULT_SOC_CRITICAL_LOW" 30 "FAULT_PACK_VOLTAGE_MISMATCH" 31 "FAULT_EEPROM_READ_ERROR" 32 "FAULT_EEPROM_WRITE_ERROR" 33 "FAULT_EEPROM_VALIDATION_ERROR" 34 "FAULT_STARTUP_FAILURE" 35 "FAULT_WATCHDOG_RESET" 36 "FAULT_STACK_OVERFLOW" 37 "FAULT_UART1_TX" 38 "FAULT_UART1_RX" 39 "FAULT_UART2_TX" 40 "FAULT_UART2_RX" 41 "FAULT_OW_DETECTED_CELL" 42 "FAULT_OW_DETECTED_RTH" 255 "EMPTY" ;
 VAL_ 1795 fault2_index_type 0 "SLAVE" 1 "CELL" 2 "CHANNEL" 3 "CONTACTORS" 4 "SLAVE_AND_CELL" 5 "THERMISTOR" 6 "SLAVE_AND_THERMISTOR" 7 "NONE" ;
 VAL_ 130 Balancing_Request 0 "BALANCING OFF" 1 "BALANCING ON" ;
-VAL_ 220 programming_request 1 "JumpToBootloader" ;
 VAL_ 129 Charging_Request 0 "CHARGING OFF" 1 "CHARGING ON" ;
 VAL_ 1872 vcu_state 0 "STATE_INIT" 1 "STATE_SHUTDOWN" 2 "STATE_STANDBY" 3 "STATE_PRECHARGE" 4 "STATE_WAITING_FOR_R2D_MANUAL" 5 "STATE_WAITING_FOR_R2D_AUTO" 6 "STATE_READY_MANUAL" 7 "STATE_READY_AUTONOMOUS" 8 "STATE_AS_EMERGENCY" ;
 VAL_ 1872 throttle_status 0 "COAST" 1 "DRIVE" 2 "REGEN" 3 "REGEN_OFF_DC_VOLTAGE" 4 "APPS_ERROR" 5 "INVERTER_FAULT" 6 "BSPD_CUT" ;
@@ -1486,4 +1811,219 @@ VAL_ 1872 tv_state 0 "DISABLED" 1 "NO_FRONT_WHEEL_SPEED" 2 "NO_STEERING_ANGLE" 3
 VAL_ 1872 front_wheel_speed_ok 0 "MISSING" 1 "OK" ;
 VAL_ 1872 steering_angle_ok 0 "MISSING" 1 "OK" ;
 VAL_ 1801 SDC_State 0 "There is no SDC on the AMS" 1 "We have SDC on the AMS" ;
+VAL_ 9 Silence 0 "Resume" 1 "Silence" ;
+VAL_ 10 Board_ID 0 "None" 1 "Acquisition_Board1" 2 "Acquisition_Board2" 3 "Acquisition_Board3" 4 "Acquisition_Board4" 5 "Acquisition_Board5" 6 "Acquisition_Board6" 7 "Acquisition_Board7" 8 "Acquisition_Board8" 9 "VCU" 10 "PDM" 11 "BMS" 12 "ICD" 13 "Data_Station" ;
+VAL_ 10 Command 0 "Enter_Flash_Mode" 1 "Ping" 2 "Begin" 3 "End" 4 "Abort" 5 "Boot" 6 "Firmware_Data" ;
+VAL_ 11 Board_ID 0 "None" 1 "Acquisition_Board1" 2 "Acquisition_Board2" 3 "Acquisition_Board3" 4 "Acquisition_Board4" 5 "Acquisition_Board5" 6 "Acquisition_Board6" 7 "Acquisition_Board7" 8 "Acquisition_Board8" 9 "VCU" 10 "PDM" 11 "BMS" 12 "ICD" 13 "Data_Station" ;
+VAL_ 12 Board_ID 0 "None" 1 "Acquisition_Board1" 2 "Acquisition_Board2" 3 "Acquisition_Board3" 4 "Acquisition_Board4" 5 "Acquisition_Board5" 6 "Acquisition_Board6" 7 "Acquisition_Board7" 8 "Acquisition_Board8" 9 "VCU" 10 "PDM" 11 "BMS" 12 "ICD" 13 "Data_Station" ;
+VAL_ 12 Response 0 "Ready" 1 "Ack" 2 "Error" 3 "Version" ;
+VAL_ 12 Upload_State 0 "Idle" 1 "Erasing" 2 "Receiving" 3 "Validating" 4 "Committed" 5 "Failed" ;
+VAL_ 12 Reset_Motive 0 "Power_On" 1 "CAN_Request" 2 "No_Valid_Application" 3 "Watchdog" 4 "Rollback" 5 "Reset_Pin" 6 "Button" ;
+VAL_ 12 Ack_Command 0 "Enter_Flash_Mode" 1 "Ping" 2 "Begin" 3 "End" 4 "Abort" 5 "Boot" 6 "Firmware_Data" ;
+VAL_ 12 Error_Command 0 "Enter_Flash_Mode" 1 "Ping" 2 "Begin" 3 "End" 4 "Abort" 5 "Boot" 6 "Firmware_Data" ;
+VAL_ 12 Error_ID 0 "None" 1 "Header" 2 "TLV" 3 "Hash" 4 "Vectors" 5 "CRC" 6 "Frame" 7 "State" 8 "Size" 9 "Offset" 10 "Flash_Read" 11 "Flash_Write" 12 "Flash_Erase" 13 "Flash_Unlock" 14 "Flash_Lock" 15 "CAN_Queue" 16 "CAN_Timeout" 17 "Handoff" 18 "Flash_Config" 19 "Inactivity" 20 "Record" 21 "Flash_Operation" ;
+SG_MUL_VAL_ 1297 _B1_Trigger_spare IVT_ID_Response 177 - 177;
+SG_MUL_VAL_ 1297 _B1_07_Trigger_WH IVT_ID_Response 177 - 177;
+SG_MUL_VAL_ 1297 _B1_06_Trigger_As IVT_ID_Response 177 - 177;
+SG_MUL_VAL_ 1297 _B1_05_Trigger_W IVT_ID_Response 177 - 177;
+SG_MUL_VAL_ 1297 _B1_04_Trigger_T IVT_ID_Response 177 - 177;
+SG_MUL_VAL_ 1297 _B1_03_Trigger_U3 IVT_ID_Response 177 - 177;
+SG_MUL_VAL_ 1297 _B1_02_Trigger_U2 IVT_ID_Response 177 - 177;
+SG_MUL_VAL_ 1297 _B1_01_Trigger_U1 IVT_ID_Response 177 - 177;
+SG_MUL_VAL_ 1297 _B1_00_Trigger_I IVT_ID_Response 177 - 177;
+SG_MUL_VAL_ 1297 _B2_Resp_Store_Device_SN IVT_ID_Response 178 - 178;
+SG_MUL_VAL_ 1297 _FF_Wrong_Command IVT_ID_Response 255 - 255;
+SG_MUL_VAL_ 1297 _BF_Restart_Alive_SN IVT_ID_Response 191 - 191;
+SG_MUL_VAL_ 1297 _BF_Restart_Alive_Cmd_ID IVT_ID_Response 191 - 191;
+SG_MUL_VAL_ 1297 _BA_Resp_SW_Ver_Vear IVT_ID_Response 186 - 186;
+SG_MUL_VAL_ 1297 _BA_Resp_SW_Ver_Revision IVT_ID_Response 186 - 186;
+SG_MUL_VAL_ 1297 _BA_Resp_SW_Ver_Month IVT_ID_Response 186 - 186;
+SG_MUL_VAL_ 1297 _BA_Resp_SW_Ver_Minor IVT_ID_Response 186 - 186;
+SG_MUL_VAL_ 1297 _BA_Resp_SW_Ver_Internal IVT_ID_Response 186 - 186;
+SG_MUL_VAL_ 1297 _BA_Resp_SW_Ver_Day IVT_ID_Response 186 - 186;
+SG_MUL_VAL_ 1297 _B9_Resp_Device_Com IVT_ID_Response 185 - 185;
+SG_MUL_VAL_ 1297 _B9_Resp_Device_current IVT_ID_Response 185 - 185;
+SG_MUL_VAL_ 1297 _B9_Resp_Device_TOI IVT_ID_Response 185 - 185;
+SG_MUL_VAL_ 1297 _B9_Resp_Device_V_supply IVT_ID_Response 185 - 185;
+SG_MUL_VAL_ 1297 _B9_Resp_Device_Voltage_chan IVT_ID_Response 185 - 185;
+SG_MUL_VAL_ 1297 _80_Resp_MeasError_Item IVT_ID_Response 128 - 128;
+SG_MUL_VAL_ 1297 _80_Resp_MeasError_Count_Mask IVT_ID_Response 128 - 128;
+SG_MUL_VAL_ 1297 _81_Resp_SystemError_Item IVT_ID_Response 129 - 129;
+SG_MUL_VAL_ 1297 _81_Resp_SystemError_Count_Mask IVT_ID_Response 129 - 129;
+SG_MUL_VAL_ 1297 _82_Resp_AllLogData_Item IVT_ID_Response 130 - 130;
+SG_MUL_VAL_ 1297 _82_Resp_AllLogData_Counter IVT_ID_Response 130 - 130;
+SG_MUL_VAL_ 1297 _83_Resp_LogData_Item IVT_ID_Response 131 - 131;
+SG_MUL_VAL_ 1297 _83_Resp_LogData_Counter IVT_ID_Response 131 - 131;
+SG_MUL_VAL_ 1297 _90_Resp_Can_ID_SN_I IVT_ID_Response 144 - 144;
+SG_MUL_VAL_ 1297 _90_Resp_Can_ID_val_I IVT_ID_Response 144 - 144;
+SG_MUL_VAL_ 1297 _91_Resp_Can_ID_SN_U1 IVT_ID_Response 145 - 145;
+SG_MUL_VAL_ 1297 _91_Resp_Can_ID_val_U1 IVT_ID_Response 145 - 145;
+SG_MUL_VAL_ 1297 _92_Resp_Can_ID_SN_U2 IVT_ID_Response 146 - 146;
+SG_MUL_VAL_ 1297 _92_Resp_Can_ID_val_U2 IVT_ID_Response 146 - 146;
+SG_MUL_VAL_ 1297 _93_Resp_Can_ID_SN_U3 IVT_ID_Response 147 - 147;
+SG_MUL_VAL_ 1297 _93_Resp_Can_ID_val_U3 IVT_ID_Response 147 - 147;
+SG_MUL_VAL_ 1297 _94_Resp_Can_ID_SN_T IVT_ID_Response 148 - 148;
+SG_MUL_VAL_ 1297 _94_Resp_Can_ID_val_T IVT_ID_Response 148 - 148;
+SG_MUL_VAL_ 1297 _95_Resp_Can_ID_SN_W IVT_ID_Response 149 - 149;
+SG_MUL_VAL_ 1297 _95_Resp_Can_ID_val_W IVT_ID_Response 149 - 149;
+SG_MUL_VAL_ 1297 _96_Resp_Can_ID_SN_As IVT_ID_Response 150 - 150;
+SG_MUL_VAL_ 1297 _96_Resp_Can_ID_val_As IVT_ID_Response 150 - 150;
+SG_MUL_VAL_ 1297 _97_Resp_Can_ID_SN_Wh IVT_ID_Response 151 - 151;
+SG_MUL_VAL_ 1297 _97_Resp_Can_ID_val_Wh IVT_ID_Response 151 - 151;
+SG_MUL_VAL_ 1297 _9D_Resp_Can_ID_SN_Command IVT_ID_Response 157 - 157;
+SG_MUL_VAL_ 1297 _9D_Resp_Can_ID_val_Command IVT_ID_Response 157 - 157;
+SG_MUL_VAL_ 1297 _9F_Resp_Can_ID_SN_Response IVT_ID_Response 159 - 159;
+SG_MUL_VAL_ 1297 _9F_Resp_Can_ID_val_Response IVT_ID_Response 159 - 159;
+SG_MUL_VAL_ 1297 _A0_Resp_CycleTime_I IVT_ID_Response 160 - 160;
+SG_MUL_VAL_ 1297 _A0_Resp_Endianess_I IVT_ID_Response 160 - 160;
+SG_MUL_VAL_ 1297 _A0_Resp_Sign_I IVT_ID_Response 160 - 160;
+SG_MUL_VAL_ 1297 _A0_Resp_TriggerMode_I IVT_ID_Response 160 - 160;
+SG_MUL_VAL_ 1297 _A1_Resp_CycleTime_U1 IVT_ID_Response 161 - 161;
+SG_MUL_VAL_ 1297 _A1_Resp_Endianess_U1 IVT_ID_Response 161 - 161;
+SG_MUL_VAL_ 1297 _A1_Resp_Sign_U1 IVT_ID_Response 161 - 161;
+SG_MUL_VAL_ 1297 _A1_Resp_TriggerMode_U1 IVT_ID_Response 161 - 161;
+SG_MUL_VAL_ 1297 _A2_Resp_CycleTime_U2 IVT_ID_Response 162 - 162;
+SG_MUL_VAL_ 1297 _A2_Resp_Endianess_U2 IVT_ID_Response 162 - 162;
+SG_MUL_VAL_ 1297 _A2_Resp_Sign_U2 IVT_ID_Response 162 - 162;
+SG_MUL_VAL_ 1297 _A2_Resp_TriggerMode_U2 IVT_ID_Response 162 - 162;
+SG_MUL_VAL_ 1297 _A3_Resp_CycleTime_U3 IVT_ID_Response 163 - 163;
+SG_MUL_VAL_ 1297 _A3_Resp_Endianess_U3 IVT_ID_Response 163 - 163;
+SG_MUL_VAL_ 1297 _A3_Resp_Sign_U3 IVT_ID_Response 163 - 163;
+SG_MUL_VAL_ 1297 _A3_Resp_TriggerMode_U3 IVT_ID_Response 163 - 163;
+SG_MUL_VAL_ 1297 _A4_Resp_CycleTime_T IVT_ID_Response 164 - 164;
+SG_MUL_VAL_ 1297 _A4_Resp_Endianess_T IVT_ID_Response 164 - 164;
+SG_MUL_VAL_ 1297 _A4_Resp_Sign_T IVT_ID_Response 164 - 164;
+SG_MUL_VAL_ 1297 _A4_Resp_TriggerMode_T IVT_ID_Response 164 - 164;
+SG_MUL_VAL_ 1297 _A5_Resp_CycleTime_W IVT_ID_Response 165 - 165;
+SG_MUL_VAL_ 1297 _A5_Resp_Endianess_W IVT_ID_Response 165 - 165;
+SG_MUL_VAL_ 1297 _A5_Resp_Sign_W IVT_ID_Response 165 - 165;
+SG_MUL_VAL_ 1297 _A5_Resp_TriggerMode_W IVT_ID_Response 165 - 165;
+SG_MUL_VAL_ 1297 _A6_Resp_CycleTime_As IVT_ID_Response 166 - 166;
+SG_MUL_VAL_ 1297 _A6_Resp_Endianess_As IVT_ID_Response 166 - 166;
+SG_MUL_VAL_ 1297 _A6_Resp_Sign_As IVT_ID_Response 166 - 166;
+SG_MUL_VAL_ 1297 _A6_Resp_TriggerMode_As IVT_ID_Response 166 - 166;
+SG_MUL_VAL_ 1297 _A7_Resp_CycleTime_WH IVT_ID_Response 167 - 167;
+SG_MUL_VAL_ 1297 _A7_Resp_Endianess_WH IVT_ID_Response 167 - 167;
+SG_MUL_VAL_ 1297 _A7_Resp_Sign_WH IVT_ID_Response 167 - 167;
+SG_MUL_VAL_ 1297 _A7_Resp_TriggerMode_WH IVT_ID_Response 167 - 167;
+SG_MUL_VAL_ 1297 _B0_Resp_Reset_Item IVT_ID_Response 176 - 176;
+SG_MUL_VAL_ 1297 _B0_Resp_Reset_Device_SN IVT_ID_Response 176 - 176;
+SG_MUL_VAL_ 1297 _B2_Resp_Store_dummy IVT_ID_Response 178 - 178;
+SG_MUL_VAL_ 1297 _B3_Resp_Oc_Test_Time IVT_ID_Response 179 - 179;
+SG_MUL_VAL_ 1297 _B4_Resp_Actual_Mode IVT_ID_Response 180 - 180;
+SG_MUL_VAL_ 1297 _B4_Resp_Code_Level IVT_ID_Response 180 - 180;
+SG_MUL_VAL_ 1297 _B4_Resp_Startup_Mode IVT_ID_Response 180 - 180;
+SG_MUL_VAL_ 1297 _B5_Resp_OC_Pos_Reset_Threshold IVT_ID_Response 181 - 181;
+SG_MUL_VAL_ 1297 _B5_Resp_OC_Pos_Set_Threshold IVT_ID_Response 181 - 181;
+SG_MUL_VAL_ 1297 _B6_Resp_OC_Neg_Reset_Threshold IVT_ID_Response 182 - 182;
+SG_MUL_VAL_ 1297 _B6_Resp_OC_Neg_Set_Threshold IVT_ID_Response 182 - 182;
+SG_MUL_VAL_ 1297 _B9_Resp_Device_type IVT_ID_Response 185 - 185;
+SG_MUL_VAL_ 1297 _BA_Resp_SW_Ver_Major_HW IVT_ID_Response 186 - 186;
+SG_MUL_VAL_ 1297 _BB_Resp_Serien_Nr IVT_ID_Response 187 - 187;
+SG_MUL_VAL_ 1297 _BC_Resp_Art_N IVT_ID_Response 188 - 188;
+SG_MUL_VAL_ 1041 _31_01_Trigger_U1 IVT_ID_Cmd 49 - 49;
+SG_MUL_VAL_ 1041 _31_07_Trigger_WH IVT_ID_Cmd 49 - 49;
+SG_MUL_VAL_ 1041 _31_06_Trigger_As IVT_ID_Cmd 49 - 49;
+SG_MUL_VAL_ 1041 _31_05_Trigger_W IVT_ID_Cmd 49 - 49;
+SG_MUL_VAL_ 1041 _31_04_Trigger_T IVT_ID_Cmd 49 - 49;
+SG_MUL_VAL_ 1041 _31_03_Trigger_U3 IVT_ID_Cmd 49 - 49;
+SG_MUL_VAL_ 1041 _31_Trigger_spare IVT_ID_Cmd 49 - 49;
+SG_MUL_VAL_ 1041 _31_02_Trigger_U2 IVT_ID_Cmd 49 - 49;
+SG_MUL_VAL_ 1041 _10_Set_Can_ID_SN_I IVT_ID_Cmd 16 - 16;
+SG_MUL_VAL_ 1041 _10_Set_Can_ID_val_I IVT_ID_Cmd 16 - 16;
+SG_MUL_VAL_ 1041 _11_Set_Can_ID_SN_U1 IVT_ID_Cmd 17 - 17;
+SG_MUL_VAL_ 1041 _11_Set_Can_ID_val_U1 IVT_ID_Cmd 17 - 17;
+SG_MUL_VAL_ 1041 _12_Set_Can_ID_SN_U2 IVT_ID_Cmd 18 - 18;
+SG_MUL_VAL_ 1041 _12_Set_Can_ID_val_U2 IVT_ID_Cmd 18 - 18;
+SG_MUL_VAL_ 1041 _13_Set_Can_ID_SN_U3 IVT_ID_Cmd 19 - 19;
+SG_MUL_VAL_ 1041 _13_Set_Can_ID_val_U3 IVT_ID_Cmd 19 - 19;
+SG_MUL_VAL_ 1041 _14_Set_Can_ID_SN_T IVT_ID_Cmd 20 - 20;
+SG_MUL_VAL_ 1041 _14_Set_Can_ID_val_T IVT_ID_Cmd 20 - 20;
+SG_MUL_VAL_ 1041 _15_Set_Can_ID_SN_W IVT_ID_Cmd 21 - 21;
+SG_MUL_VAL_ 1041 _15_Set_Can_ID_val_W IVT_ID_Cmd 21 - 21;
+SG_MUL_VAL_ 1041 _16_Set_Can_ID_SN_As IVT_ID_Cmd 22 - 22;
+SG_MUL_VAL_ 1041 _16_Set_Can_ID_val_As IVT_ID_Cmd 22 - 22;
+SG_MUL_VAL_ 1041 _17_Set_Can_ID_SN_Wh IVT_ID_Cmd 23 - 23;
+SG_MUL_VAL_ 1041 _17_Set_Can_ID_val_Wh IVT_ID_Cmd 23 - 23;
+SG_MUL_VAL_ 1041 _1D_Set_Can_ID_SN_Command IVT_ID_Cmd 29 - 29;
+SG_MUL_VAL_ 1041 _1D_Set_Can_ID_val_Command IVT_ID_Cmd 29 - 29;
+SG_MUL_VAL_ 1041 _1F_Set_Can_ID_SN_Response IVT_ID_Cmd 31 - 31;
+SG_MUL_VAL_ 1041 _1F_Set_Can_ID_val_Response IVT_ID_Cmd 31 - 31;
+SG_MUL_VAL_ 1041 _20_Conf_CycleTime_I IVT_ID_Cmd 32 - 32;
+SG_MUL_VAL_ 1041 _20_Conf_Endianess_I IVT_ID_Cmd 32 - 32;
+SG_MUL_VAL_ 1041 _20_Conf_Sign_I IVT_ID_Cmd 32 - 32;
+SG_MUL_VAL_ 1041 _20_Conf_TriggerMode_I IVT_ID_Cmd 32 - 32;
+SG_MUL_VAL_ 1041 _21_Conf_CycleTime_U1 IVT_ID_Cmd 33 - 33;
+SG_MUL_VAL_ 1041 _21_Conf_Endianess_U1 IVT_ID_Cmd 33 - 33;
+SG_MUL_VAL_ 1041 _21_Conf_Sign_U1 IVT_ID_Cmd 33 - 33;
+SG_MUL_VAL_ 1041 _21_Conf_TriggerMode_U1 IVT_ID_Cmd 33 - 33;
+SG_MUL_VAL_ 1041 _22_Conf_CycleTime_U2 IVT_ID_Cmd 34 - 34;
+SG_MUL_VAL_ 1041 _22_Conf_Endianess_U2 IVT_ID_Cmd 34 - 34;
+SG_MUL_VAL_ 1041 _22_Conf_Sign_U2 IVT_ID_Cmd 34 - 34;
+SG_MUL_VAL_ 1041 _22_Conf_TriggerMode_U2 IVT_ID_Cmd 34 - 34;
+SG_MUL_VAL_ 1041 _23_Conf_CycleTime_U3 IVT_ID_Cmd 35 - 35;
+SG_MUL_VAL_ 1041 _23_Conf_Endianess_U3 IVT_ID_Cmd 35 - 35;
+SG_MUL_VAL_ 1041 _23_Conf_Sign_U3 IVT_ID_Cmd 35 - 35;
+SG_MUL_VAL_ 1041 _23_Conf_TriggerMode_U3 IVT_ID_Cmd 35 - 35;
+SG_MUL_VAL_ 1041 _24_Conf_CycleTime_T IVT_ID_Cmd 36 - 36;
+SG_MUL_VAL_ 1041 _24_Conf_Endianess_T IVT_ID_Cmd 36 - 36;
+SG_MUL_VAL_ 1041 _24_Conf_Sign_T IVT_ID_Cmd 36 - 36;
+SG_MUL_VAL_ 1041 _24_Conf_TriggerMode_T IVT_ID_Cmd 36 - 36;
+SG_MUL_VAL_ 1041 _25_Conf_CycleTime_W IVT_ID_Cmd 37 - 37;
+SG_MUL_VAL_ 1041 _25_Conf_Endianess_W IVT_ID_Cmd 37 - 37;
+SG_MUL_VAL_ 1041 _25_Conf_Sign_W IVT_ID_Cmd 37 - 37;
+SG_MUL_VAL_ 1041 _25_Conf_TriggerMode_W IVT_ID_Cmd 37 - 37;
+SG_MUL_VAL_ 1041 _26_Conf_CycleTime_As IVT_ID_Cmd 38 - 38;
+SG_MUL_VAL_ 1041 _26_Conf_Endianess_As IVT_ID_Cmd 38 - 38;
+SG_MUL_VAL_ 1041 _26_Conf_Sign_As IVT_ID_Cmd 38 - 38;
+SG_MUL_VAL_ 1041 _26_Conf_TriggerMode_As IVT_ID_Cmd 38 - 38;
+SG_MUL_VAL_ 1041 _27_Conf_CycleTime_WH IVT_ID_Cmd 39 - 39;
+SG_MUL_VAL_ 1041 _27_Conf_Endianess_WH IVT_ID_Cmd 39 - 39;
+SG_MUL_VAL_ 1041 _27_Conf_Sign_WH IVT_ID_Cmd 39 - 39;
+SG_MUL_VAL_ 1041 _27_Conf_TriggerMode_WH IVT_ID_Cmd 39 - 39;
+SG_MUL_VAL_ 1041 _30_Reset_Item IVT_ID_Cmd 48 - 48;
+SG_MUL_VAL_ 1041 _30_Reset_Device_SN IVT_ID_Cmd 48 - 48;
+SG_MUL_VAL_ 1041 _31_00_Trigger_I IVT_ID_Cmd 49 - 49;
+SG_MUL_VAL_ 1041 _32_Store_dummy IVT_ID_Cmd 50 - 50;
+SG_MUL_VAL_ 1041 _33_Oc_Test_Time IVT_ID_Cmd 51 - 51;
+SG_MUL_VAL_ 1041 _34_Actual_Mode IVT_ID_Cmd 52 - 52;
+SG_MUL_VAL_ 1041 _34_Code_Level IVT_ID_Cmd 52 - 52;
+SG_MUL_VAL_ 1041 _34_Startup_Mode IVT_ID_Cmd 52 - 52;
+SG_MUL_VAL_ 1041 _35_OC_Pos_Reset_Threshold IVT_ID_Cmd 53 - 53;
+SG_MUL_VAL_ 1041 _35_OC_Pos_Set_Threshold IVT_ID_Cmd 53 - 53;
+SG_MUL_VAL_ 1041 _36_OC_Neg_Reset_Threshold IVT_ID_Cmd 54 - 54;
+SG_MUL_VAL_ 1041 _36_OC_Neg_Set_Threshold IVT_ID_Cmd 54 - 54;
+SG_MUL_VAL_ 1041 _3A_RESTART_to_Bitrate IVT_ID_Cmd 58 - 58;
+SG_MUL_VAL_ 1041 _3D_Restart_Default_Dummy IVT_ID_Cmd 61 - 61;
+SG_MUL_VAL_ 1041 _3F_Restart_Dummy IVT_ID_Cmd 63 - 63;
+SG_MUL_VAL_ 1041 _40_Get_MeasError_Item IVT_ID_Cmd 64 - 64;
+SG_MUL_VAL_ 1041 _41_Get_SystemError_Item IVT_ID_Cmd 65 - 65;
+SG_MUL_VAL_ 1041 _42_Get_AllLogData_Item IVT_ID_Cmd 66 - 66;
+SG_MUL_VAL_ 1041 _43_Get_LogData_Item IVT_ID_Cmd 67 - 67;
+SG_MUL_VAL_ 1041 _50_Get_Can_ID_SN_I IVT_ID_Cmd 80 - 80;
+SG_MUL_VAL_ 1041 _51_Get_Can_ID_SN_U1 IVT_ID_Cmd 81 - 81;
+SG_MUL_VAL_ 1041 _52_Get_Can_ID_SN_U2 IVT_ID_Cmd 82 - 82;
+SG_MUL_VAL_ 1041 _53_Get_Can_ID_SN_U3 IVT_ID_Cmd 83 - 83;
+SG_MUL_VAL_ 1041 _54_Get_Can_ID_SN_T IVT_ID_Cmd 84 - 84;
+SG_MUL_VAL_ 1041 _55_Get_Can_ID_SN_W IVT_ID_Cmd 85 - 85;
+SG_MUL_VAL_ 1041 _56_Get_Can_ID_SN_As IVT_ID_Cmd 86 - 86;
+SG_MUL_VAL_ 1041 _57_Get_Can_ID_SN_Wh IVT_ID_Cmd 87 - 87;
+SG_MUL_VAL_ 1041 _5D_Get_Can_ID_SN_Command IVT_ID_Cmd 93 - 93;
+SG_MUL_VAL_ 1041 _5F_Get_Can_ID_SN_Response IVT_ID_Cmd 95 - 95;
+SG_MUL_VAL_ 1041 _60_Get_Result_dummy_I IVT_ID_Cmd 96 - 96;
+SG_MUL_VAL_ 1041 _61_Get_Result_dummy_U1 IVT_ID_Cmd 97 - 97;
+SG_MUL_VAL_ 1041 _62_Get_Result_dummy_U2 IVT_ID_Cmd 98 - 98;
+SG_MUL_VAL_ 1041 _63_Get_Result_dummy_U3 IVT_ID_Cmd 99 - 99;
+SG_MUL_VAL_ 1041 _64_Get_Result_dummy_T IVT_ID_Cmd 100 - 100;
+SG_MUL_VAL_ 1041 _65_Get_Result_dummy_W IVT_ID_Cmd 101 - 101;
+SG_MUL_VAL_ 1041 _66_Get_Result_dummy_As IVT_ID_Cmd 102 - 102;
+SG_MUL_VAL_ 1041 _67_Get_Result_dummy_Wh IVT_ID_Cmd 103 - 103;
+SG_MUL_VAL_ 1041 _73_Get_OC_Test_dummy IVT_ID_Cmd 115 - 115;
+SG_MUL_VAL_ 1041 _74_Get_Mode_dummy IVT_ID_Cmd 116 - 116;
+SG_MUL_VAL_ 1041 _75_Get_OC_Pos_dummy IVT_ID_Cmd 117 - 117;
+SG_MUL_VAL_ 1041 _76_Get_OC_Neg_dummy IVT_ID_Cmd 118 - 118;
+SG_MUL_VAL_ 1041 _79_Get_Device_Id_dummy IVT_ID_Cmd 121 - 121;
+SG_MUL_VAL_ 1041 _7A_Get_SW_Version_dummy IVT_ID_Cmd 122 - 122;
+SG_MUL_VAL_ 1041 _7B_Get_Serien_Nr_dummy IVT_ID_Cmd 123 - 123;
+SG_MUL_VAL_ 1041 _7C_Get_Art_Nr_dummy IVT_ID_Cmd 124 - 124;
 

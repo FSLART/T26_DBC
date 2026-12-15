@@ -33,8 +33,15 @@ NS_ :
 
 BS_:
 
-BU_: Acquisition_Board2 Acquisition_Board3 Acquisition_Board5 Acquisition_Board6 Acquisition_Board7 Acquisition_Board8 VCU PDM BMS ICD Data_Station Acquisition_Board1
+BU_: Acquisition_Board2 Acquisition_Board3 Acquisition_Board5 Acquisition_Board6 Acquisition_Board7 Acquisition_Board8 VCU PDM BMS ICD Data_Station Acquisition_Board1 HOST Programable_Board
 
+
+VAL_TABLE_ Bootloader_Board_IDs 0 "None" 1 "Acquisition_Board1" 2 "Acquisition_Board2" 3 "Acquisition_Board3" 4 "Acquisition_Board4" 5 "Acquisition_Board5" 6 "Acquisition_Board6" 7 "Acquisition_Board7" 8 "Acquisition_Board8" 9 "VCU" 10 "PDM" 11 "BMS" 12 "ICD" 13 "Data_Station" ;
+VAL_TABLE_ Bootloader_Commands 0 "Enter_Flash_Mode" 1 "Ping" 2 "Begin" 3 "End" 4 "Abort" 5 "Boot" 6 "Firmware_Data" ;
+VAL_TABLE_ Bootloader_Responses 0 "Ready" 1 "Ack" 2 "Error" 3 "Version" ;
+VAL_TABLE_ Bootloader_Upload_States 0 "Idle" 1 "Erasing" 2 "Receiving" 3 "Validating" 4 "Committed" 5 "Failed" ;
+VAL_TABLE_ Bootloader_Reset_Motives 0 "Power_On" 1 "CAN_Request" 2 "No_Valid_Application" 3 "Watchdog" 4 "Rollback" 5 "Reset_Pin" 6 "Button" ;
+VAL_TABLE_ Bootloader_Error_IDs 0 "None" 1 "Header" 2 "TLV" 3 "Hash" 4 "Vectors" 5 "CRC" 6 "Frame" 7 "State" 8 "Size" 9 "Offset" 10 "Flash_Read" 11 "Flash_Write" 12 "Flash_Erase" 13 "Flash_Unlock" 14 "Flash_Lock" 15 "CAN_Queue" 16 "CAN_Timeout" 17 "Handoff" 18 "Flash_Config" 19 "Inactivity" 20 "Record" 21 "Flash_Operation" ;
 
 BO_ 3221225472 VECTOR__INDEPENDENT_SIG_MSG: 0 Vector__XXX
  SG_ NewSignal_0017 : 32|8@1+ (1,0) [0|0] "" Vector__XXX
@@ -465,6 +472,37 @@ BO_ 1872 Master_MSC_ID_3: 8 BMS
  SG_ overall_minimum_temperature : 48|16@1+ (0.01,0) [0|0] "degC" Vector__XXX
 
 
+BO_ 9 Bootloader_Bus_Control: 1 HOST
+ SG_ Silence : 0|1@1+ (1,0) [0|1] ""  Programable_Board
+
+BO_ 10 Bootloader_Command: 8 HOST
+ SG_ Board_ID : 0|8@1+ (1,0) [0|255] ""  Programable_Board
+ SG_ Command M : 8|8@1+ (1,0) [0|255] ""  Programable_Board
+ SG_ Firmware_Size m2 : 16|32@1+ (1,0) [0|4294967295] "bytes"  Programable_Board
+ SG_ Firmware_CRC32 m3 : 16|32@1+ (1,0) [0|4294967295] ""  Programable_Board
+
+BO_ 11 Bootloader_Firmware_Data: 8 HOST
+ SG_ Board_ID : 0|8@1+ (1,0) [0|255] ""  Programable_Board
+ SG_ Offset : 8|24@1+ (1,0) [0|16777215] "bytes"  Programable_Board
+ SG_ Data : 32|32@1+ (1,0) [0|4294967295] ""  Programable_Board
+
+BO_ 12 Bootloader_Response: 8 Programable_Board
+ SG_ Board_ID : 0|8@1+ (1,0) [0|255] ""  HOST
+ SG_ Response M : 8|8@1+ (1,0) [0|255] ""  HOST
+ SG_ Protocol m0 : 16|8@1+ (1,0) [0|255] ""  HOST
+ SG_ Available_Slots m0 : 24|4@1+ (1,0) [0|15] ""  HOST
+ SG_ Upload_State m0 : 28|4@1+ (1,0) [0|15] ""  HOST
+ SG_ Reset_Motive m0 : 32|8@1+ (1,0) [0|255] ""  HOST
+ SG_ Major m0 : 40|8@1+ (1,0) [0|255] ""  HOST
+ SG_ Minor m0 : 48|8@1+ (1,0) [0|255] ""  HOST
+ SG_ Patch m0 : 56|8@1+ (1,0) [0|255] ""  HOST
+ SG_ Ack_Command m1 : 16|8@1+ (1,0) [0|255] ""  HOST
+ SG_ Next_Offset m1 : 24|24@1+ (1,0) [0|16777215] "bytes"  HOST
+ SG_ Error_Command m2 : 16|8@1+ (1,0) [0|255] ""  HOST
+ SG_ Error_ID m2 : 24|8@1+ (1,0) [0|255] ""  HOST
+ SG_ Operation_Cancelled m2 : 32|1@1+ (1,0) [0|1] ""  HOST
+ SG_ Detail m2 : 40|24@1+ (1,0) [0|16777215] ""  HOST
+ SG_ Hash m3 : 23|48@0+ (1,0) [0|281474976710655] ""  HOST
 
 CM_ BU_ ICD "Isabellenhuette ISAscale ICD shunt current sensor (datasheet v1.3)";
 CM_ BU_ Data_Station "RPi 5 CAN Shield";
@@ -509,4 +547,25 @@ CM_ BO_ 1281 "Response frame to requests, D0 = response MUX ID. Also carries sta
 CM_ SG_ 1281 Resp_AhCounter "Ampere-hour counter in mAs (divide by 3.6e6 for Ah).";
 CM_ SG_ 1281 Resp_DevId_Frame "Device ID is a 4-frame multiframe response (counter 0..3), ASCII chars e.g. ICD-A-0100-CAN2-12.";
 CM_ SG_ 1281 Resp_HwVer_Frame "HW version is a 2-frame multiframe response (counter 0..1), ASCII chars.";
+
+CM_ BO_ 9 "Broadcast. Silence=1: every board stops its normal transmissions until Silence=0 or reset";
+CM_ BO_ 10 "Host command to one board (Board_ID). The board answers with Bootloader_Response";
+CM_ BO_ 11 "4 bytes of the image at Offset, for the board in Board_ID. Answered with Response Ack (Next_Offset)";
+CM_ BO_ 12 "Board reply. Sent only when the host addresses that Board_ID";
+CM_ SG_ 10 Firmware_CRC32 "CRC-32 (IEEE, reflected) of the whole uploaded image";
+CM_ SG_ 12 Available_Slots "Bit mask of valid images: bit0 = application slot, bit1 = staging slot";
+CM_ SG_ 12 Hash "First 6 bytes of the git commit of the application (12 hex), from image TLV 0xA0";
+CM_ SG_ 12 Detail "Error-specific value: offset, byte count or HAL error";
+CM_ SG_ 12 Operation_Cancelled "1 = the upload was aborted and must restart with Begin";
+VAL_ 9 Silence 0 "Resume" 1 "Silence" ;
+VAL_ 10 Board_ID 0 "None" 1 "Acquisition_Board1" 2 "Acquisition_Board2" 3 "Acquisition_Board3" 4 "Acquisition_Board4" 5 "Acquisition_Board5" 6 "Acquisition_Board6" 7 "Acquisition_Board7" 8 "Acquisition_Board8" 9 "VCU" 10 "PDM" 11 "BMS" 12 "ICD" 13 "Data_Station" ;
+VAL_ 10 Command 0 "Enter_Flash_Mode" 1 "Ping" 2 "Begin" 3 "End" 4 "Abort" 5 "Boot" 6 "Firmware_Data" ;
+VAL_ 11 Board_ID 0 "None" 1 "Acquisition_Board1" 2 "Acquisition_Board2" 3 "Acquisition_Board3" 4 "Acquisition_Board4" 5 "Acquisition_Board5" 6 "Acquisition_Board6" 7 "Acquisition_Board7" 8 "Acquisition_Board8" 9 "VCU" 10 "PDM" 11 "BMS" 12 "ICD" 13 "Data_Station" ;
+VAL_ 12 Board_ID 0 "None" 1 "Acquisition_Board1" 2 "Acquisition_Board2" 3 "Acquisition_Board3" 4 "Acquisition_Board4" 5 "Acquisition_Board5" 6 "Acquisition_Board6" 7 "Acquisition_Board7" 8 "Acquisition_Board8" 9 "VCU" 10 "PDM" 11 "BMS" 12 "ICD" 13 "Data_Station" ;
+VAL_ 12 Response 0 "Ready" 1 "Ack" 2 "Error" 3 "Version" ;
+VAL_ 12 Upload_State 0 "Idle" 1 "Erasing" 2 "Receiving" 3 "Validating" 4 "Committed" 5 "Failed" ;
+VAL_ 12 Reset_Motive 0 "Power_On" 1 "CAN_Request" 2 "No_Valid_Application" 3 "Watchdog" 4 "Rollback" 5 "Reset_Pin" 6 "Button" ;
+VAL_ 12 Ack_Command 0 "Enter_Flash_Mode" 1 "Ping" 2 "Begin" 3 "End" 4 "Abort" 5 "Boot" 6 "Firmware_Data" ;
+VAL_ 12 Error_Command 0 "Enter_Flash_Mode" 1 "Ping" 2 "Begin" 3 "End" 4 "Abort" 5 "Boot" 6 "Firmware_Data" ;
+VAL_ 12 Error_ID 0 "None" 1 "Header" 2 "TLV" 3 "Hash" 4 "Vectors" 5 "CRC" 6 "Frame" 7 "State" 8 "Size" 9 "Offset" 10 "Flash_Read" 11 "Flash_Write" 12 "Flash_Erase" 13 "Flash_Unlock" 14 "Flash_Lock" 15 "CAN_Queue" 16 "CAN_Timeout" 17 "Handoff" 18 "Flash_Config" 19 "Inactivity" 20 "Record" 21 "Flash_Operation" ;
 
